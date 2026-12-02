@@ -67,7 +67,10 @@ export type GalleryItem = {
 /** Real photos scraped from infinityrioranch.com, stored under /public/assets/site. */
 export const sitePhoto = (name: string) => `/assets/site/${name}`
 
-/** n → local venue image from the design bundle; site → real scraped photo. */
+/**
+ * n → local venue image from the design bundle; site → real scraped photo;
+ * url → a photo the owner uploaded to the CMS `gallery` bucket.
+ */
 const gallerySource = [
   { l: 'Grand Reception', c: 'reception', site: 'DSC3669-2.jpg' },
   { l: 'Ceremony Lawn', c: 'ceremony', site: 'wed.jpg' },
@@ -85,14 +88,21 @@ const gallerySource = [
   { l: 'Candlelit Tables', c: 'reception', site: 'DSC3699-Edit-2.jpg' },
   { l: 'Garden Ceremony', c: 'ceremony', site: 'DSC3678.jpg' },
   { l: 'First Dance', c: 'reception', site: 'DSC3699.jpg' },
-  { l: 'Floral Details', c: 'details', site: 'DSC3699-Edit-3.jpg' },
+  // Was site/DSC3699-Edit-3.jpg, whose bottom half is flat grey in the
+  // original and every derivative. Replaced with the owner's own upload of a
+  // floral reception setup until a clean copy of that photo turns up.
+  {
+    l: 'Floral Details',
+    c: 'details',
+    url: 'https://xmnneacpgjwaihwcvayx.supabase.co/storage/v1/object/public/gallery/4f733012-9550-4a8e-8f59-e5424fc632f8-DSC03058.jpg',
+  },
   { l: 'Twilight Toast', c: 'outdoor', n: 18 },
 ] as const
 
 export const gallery: GalleryItem[] = gallerySource.map((g) => ({
   label: g.l,
   cat: g.c as GalleryCategory,
-  src: 'site' in g ? sitePhoto(g.site) : venueImg(g.n as number),
+  src: 'url' in g ? g.url : 'site' in g ? sitePhoto(g.site) : venueImg(g.n as number),
 }))
 
 /** Indices that span two rows / two columns in the masonry grid. */
