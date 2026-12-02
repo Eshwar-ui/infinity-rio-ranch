@@ -15,6 +15,269 @@ import type { Post } from '@/lib/content-snapshot'
  */
 export const codePosts: Post[] = [
   {
+    // Linear VEL-320. Edits from the source Google Doc: section numbers, the
+    // A–E letters and the {#anchor} ids dropped from headings (the TOC and
+    // ids are derived from the headings), "Plan Your Wedding at Infinity at
+    // Rio Ranch" folded into the closing CTA, the doc's SEO settings,
+    // internal-link table and three JSON-LD blocks not published (seo.ts
+    // emits BlogPosting, FAQPage and BreadcrumbList from these fields; the
+    // visible FAQ answers are used for both, so markup and schema agree),
+    // the doc's internal links placed with its anchor text and its two root
+    // post URLs pointed at /blog/<slug>. The ticket gives a separate "SEO
+    // title" and "meta title" but a post has one title field — it carries
+    // the meta title, which is what renders as <title>.
+    slug: "wedding-venue-cost-austin-tx",
+    title: "How Much Does a Wedding Venue Cost in Austin, TX? A Complete 2026 Pricing Guide",
+    excerpt: "What Austin wedding venues charge, what moves the price, the pricing models venues use, the hidden costs to check and how to compare quotes before you pay a deposit.",
+    // DSC3669-2 is the empty indoor hall: herringbone floor, chandelier, sconces.
+    coverImage: "/assets/site/DSC3669-2.jpg",
+    coverAlt: "Empty climate-controlled indoor event hall with herringbone floor and chandelier at Infinity at Rio Ranch, a wedding venue in Liberty Hill near Austin, TX",
+    seoTitle: "Austin Wedding Venue Cost: Pricing & Booking Guide",
+    seoDescription: "Discover Austin wedding venue costs, rental fees, package inclusions and hidden expenses. Compare venue quotes and plan your wedding budget.",
+    category: "Venue planning",
+    tags: ["Wedding venues","Wedding budget","Austin weddings","Liberty Hill"],
+    primaryQuery: "Wedding venue cost in Austin TX",
+    author: '',
+    faqs: [
+      {
+        q: "How much does a wedding venue cost in Austin, TX?",
+        a: "Wedding venue costs vary depending on the property, date, guest count and services included. Published 2026 market research shows that Austin venue starting prices differ significantly, so request a customised quotation rather than relying on a single average.",
+      },
+      {
+        q: "What is included in a wedding venue rental fee?",
+        a: "Depending on the venue, the rental fee may include event space, tables, chairs, parking, preparation rooms and setup assistance. Always request a written list of inclusions and exclusions.",
+      },
+      {
+        q: "Are there wedding venues near Austin with indoor and outdoor spaces?",
+        a: "Yes. Some Austin-area venues provide both indoor and outdoor event spaces. Infinity at Rio Ranch in Liberty Hill offers a climate-controlled indoor hall and outdoor grounds. Confirm the availability and arrangement of each space for your wedding date.",
+      },
+      {
+        q: "Is Liberty Hill a good location for a wedding near Austin?",
+        a: "Liberty Hill is an option for couples who want to explore wedding venues outside central Austin. Consider travel distance, guest accessibility and the facilities offered by each venue.",
+      },
+      {
+        q: "Can I bring my own caterer to a wedding venue?",
+        a: "Some venues allow outside catering, while others require in-house catering or approved vendors. Infinity at Rio Ranch welcomes outside caterers and vendors. Confirm the arrangements directly with the venue team.",
+      },
+      {
+        q: "How far in advance should I book a wedding venue?",
+        a: "It is sensible to start comparing venues as soon as you have an approximate wedding date and guest count. Popular dates can have limited availability, so contact shortlisted venues early.",
+      },
+      {
+        q: "What should I check before paying a wedding venue deposit?",
+        a: "Confirm the final price, included services, payment schedule, cancellation terms, event duration, additional charges and date availability. Get the agreement in writing before making a payment.",
+      },
+      {
+        q: "Can I schedule a wedding venue tour at Infinity at Rio Ranch?",
+        a: "Yes. You can contact Infinity at Rio Ranch to discuss availability and arrange a venue tour. Enquiries are generally answered within one business day.",
+      },
+    ],
+    ctaHeading: "Plan Your Wedding at Infinity at Rio Ranch",
+    ctaBody: "Infinity at Rio Ranch offers indoor and outdoor event spaces in Liberty Hill, TX, with a climate-controlled indoor hall, outdoor grounds, a private bridal suite, a string-lit terrace and on-site parking. If you are exploring wedding venues near Austin, Georgetown, Leander or Cedar Park, share your preferred wedding date, estimated guest count and event requirements to check availability, request a customised quotation and schedule a tour.",
+    publishedAt: '2026-12-02T13:00:00.000Z',
+    updatedAt: '2026-12-02T13:00:00.000Z',
+    body: `Planning a wedding in Austin is exciting, but choosing the right venue can be one of the biggest decisions in your wedding budget. From elegant indoor reception halls to outdoor wedding settings and countryside venues, the Austin area offers several options for couples with different budgets and celebration styles.
+
+But how much should you actually budget for a wedding venue in Austin, TX?
+
+The answer depends on several factors, including your guest count, wedding date, venue location, rental duration, facilities, catering arrangements and package inclusions. Some venues charge a fixed rental fee, while others offer packages or combine venue rental with food and other services.
+
+Understanding these differences before requesting quotations can help you avoid unexpected expenses and choose a venue that fits your celebration. In this guide, we explain Austin wedding venue pricing, what affects rental costs, which questions to ask before booking, and how to compare venues around Austin and nearby communities.
+
+## How Much Does a Wedding Venue Cost in Austin, TX?
+
+Wedding venue costs in Austin vary considerably depending on the type of property, date, guest count and services included.
+
+Published market research gives a useful starting point, but the figures should be interpreted carefully. A 2026 review of 59 Austin-area wedding venues found that only 14 published a price, with a median published starting price of $5,000 among the venues in its pricing sample. Another marketplace reported a median starting price of approximately $4,800 for Austin wedding venue listings.
+
+These are different datasets and pricing methodologies, not a guaranteed price for every venue or a complete measure of what couples eventually spend. For couples, the most useful approach is to request an itemised quotation based on their actual wedding date, guest count and requirements.
+
+### What Determines Your Wedding Venue Budget?
+
+| Pricing factor | Why it matters |
+| --- | --- |
+| Wedding date | Saturdays, holidays and peak-season dates may have different rates |
+| Guest count | Larger celebrations may require more space, seating and facilities |
+| Rental duration | Additional hours may increase the total cost |
+| Venue type | Ranches, estates, banquet halls and hotels use different pricing structures |
+| Indoor and outdoor facilities | Multiple event spaces can affect the rental package |
+| Catering arrangements | Outside catering and in-house catering can have different cost implications |
+| Included amenities | Tables, chairs, preparation rooms and setup services affect overall value |
+
+**Budget tip:** Do not compare venues using only their advertised starting prices. Compare the final amount you would pay for the complete event.
+
+## What Factors Affect Wedding Venue Pricing?
+
+Before choosing a wedding venue, understand the factors that can change your final quotation.
+
+### Wedding Date and Season
+
+The wedding date can influence availability and pricing. Popular weekends and peak wedding periods may have higher demand. If your schedule is flexible, ask venues whether weekday, Friday or Sunday bookings have different rates.
+
+### Number of Guests
+
+Your expected guest count affects the space you need, seating arrangements, catering and event logistics. Before contacting venues, prepare an approximate guest list. This helps the venue recommend a suitable arrangement and provide a more accurate quotation.
+
+### Indoor Versus Outdoor Facilities
+
+Some couples prefer an indoor reception, while others want an outdoor ceremony followed by an indoor celebration. A venue with both indoor and outdoor spaces can provide flexibility when planning different parts of the wedding. However, ask whether both spaces are included in the quoted rental fee.
+
+### Rental Duration
+
+Confirm how many hours are included in the booking. Ask whether the rental period covers:
+
+- Vendor setup and decoration
+- Wedding ceremony
+- Reception and dining
+- Photography
+- Music and entertainment
+- Cleanup and teardown
+
+Additional hours, early access or extended celebrations may involve separate charges.
+
+### Amenities and Services
+
+A venue may offer tables, seating, a bridal preparation room, parking and setup assistance. Compare what is actually included instead of assuming every venue provides the same facilities.
+
+## Types of Wedding Venue Pricing Models
+
+Wedding venues commonly use different pricing structures. Understanding them makes it easier to compare quotations.
+
+### Fixed Venue Rental
+
+A fixed rental model charges for access to the venue for a specified period. This option may suit couples who want flexibility in selecting their caterers, decorators and other vendors.
+
+### Per-Person Packages
+
+Some venues calculate charges based on the number of guests. The package may include food, beverages, seating or other services. Check the minimum guest requirement and whether taxes, service charges and additional services are included.
+
+### All-Inclusive Wedding Packages
+
+All-inclusive packages combine several wedding services into one quotation. Depending on the venue, they may include catering, decoration, furniture, coordination and other arrangements. Ask for a detailed list of inclusions and exclusions before comparing an all-inclusive package with a venue-only rental.
+
+### Custom Quotations
+
+Some venues prepare quotations according to the wedding date, guest count, event duration and requested facilities. A customised quote can be useful when your celebration does not fit a standard package.
+
+## Hidden Wedding Venue Costs to Consider
+
+An attractive starting price does not always represent the complete cost of booking a venue. Before paying a deposit, check for additional charges that could affect your wedding budget.
+
+| Potential expense | What to confirm |
+| --- | --- |
+| Security deposit | Is it refundable, and under what conditions? |
+| Additional hours | What is the rate for extending the event? |
+| Catering | Are outside caterers permitted? Are there kitchen or service charges? |
+| Decoration | Are there restrictions or additional setup fees? |
+| Furniture | Are tables, chairs and seating included? |
+| Cleaning | Is cleanup included in the rental? |
+| Vendor access | Are early setup and vendor arrival included? |
+| Taxes and service fees | Are these included in the final quotation? |
+| Cancellation | What are the cancellation and rescheduling terms? |
+
+**Important:** Request a written quotation that separates the venue rental fee, optional services, mandatory charges, taxes and refundable deposits. This gives you a clearer picture of the actual amount you need to budget.
+
+## How to Compare Wedding Venue Packages
+
+Comparing wedding venues becomes easier when you use the same checklist for every property. Instead of choosing the venue with the lowest starting price, evaluate its overall suitability and value.
+
+### Wedding Venue Comparison Checklist
+
+| Comparison criteria | What to evaluate |
+| --- | --- |
+| Location | Distance from Austin and guest accessibility |
+| Venue space | Indoor, outdoor or combined facilities |
+| Guest arrangements | Seating and layout suitability |
+| Bridal preparation | Private room or preparation facilities |
+| Catering | In-house or outside catering arrangements |
+| Parking | Availability of on-site parking |
+| Setup | Who handles setup and teardown? |
+| Event support | Is a venue contact available during the event? |
+| Pricing | Complete quotation and additional charges |
+| Availability | Is your preferred date available? |
+
+### Compare the Total Cost, Not Just the Rental Fee
+
+For example, Venue A may advertise a lower rental price but require separate furniture, setup and other services. Venue B may have a higher initial quotation but include several of those facilities.
+
+The better choice depends on the complete cost, the services you need and the experience you want for your guests.
+
+## How to Choose a Wedding Venue Near Austin
+
+Austin offers a variety of wedding locations, but couples should also consider surrounding communities when comparing venues. Exploring locations outside central Austin may give you additional choices in terms of venue style, accessibility and available event spaces. Consider these areas when building your shortlist.
+
+### Georgetown, TX
+
+Georgetown is an option for couples looking at venues north of Austin. Consider travel distance, guest accommodation and accessibility when comparing properties. Our guide to finding a [wedding venue near Georgetown, TX](/blog/wedding-venue-near-georgetown-tx) covers the area in more detail.
+
+### Liberty Hill, TX
+
+Liberty Hill offers another location to explore for couples who want to consider venues outside the centre of Austin.
+
+### Leander and Cedar Park
+
+These communities may be convenient for guests travelling from the north and northwest Austin area.
+
+### Greater Austin and the Hill Country
+
+Couples looking for a more spacious setting can also explore venues around the Greater Austin region and nearby Hill Country communities.
+
+When comparing locations, check the actual travel time from your ceremony location, hotels and guests' homes.
+
+## Why Consider a Venue in Liberty Hill, TX?
+
+If you are comparing wedding venues around Austin, consider expanding your search to Liberty Hill. Infinity at Rio Ranch is a [wedding venue in Liberty Hill, TX](/) at 326 Rio Pk Dr, Liberty Hill, TX 78642, just outside Austin. The property offers indoor and outdoor event spaces across two acres, providing different settings to consider when planning a wedding celebration.
+
+### Facilities at Infinity at Rio Ranch
+
+**Indoor event hall.** The venue features a 2,600-square-foot climate-controlled indoor hall for celebrations and receptions.
+
+**Outdoor event space.** The property includes 12,400 square feet of outdoor space, offering flexibility for outdoor event arrangements.
+
+**Private bridal suite.** A private bridal suite provides a dedicated preparation space for the wedding party — more on that in our guide to choosing a [wedding venue with a bridal suite near Austin](/blog/wedding-venue-with-bridal-suite-near-austin).
+
+**String-lit terrace.** The outdoor terrace offers another setting for gatherings and evening celebrations.
+
+**Tables and elegant seating.** Venue-provided tables and seating can help simplify event arrangements. Confirm the specific furniture and quantities included in your quotation.
+
+**Setup and teardown support.** Setup and teardown are among the venue's amenities. Confirm the exact scope of assistance and any associated conditions when requesting a quote.
+
+**Catering-friendly arrangements.** Outside caterers and vendors are welcome. Discuss your preferred vendors and event requirements with the venue team.
+
+**On-site parking.** Ample parking is available on the property, which can help with guest arrangements.
+
+[Explore the venue and its facilities](/about), or [view wedding and event photographs](/gallery) of the hall, grounds and terrace. The same spaces also host birthdays, anniversaries and other celebrations — see our guide to choosing a [private event venue near Austin](/blog/private-event-venue-near-austin).
+
+### Is Infinity at Rio Ranch Suitable for Your Wedding?
+
+The best way to evaluate the property is to arrange a venue tour. You can discuss your wedding date, guest count, preferred layout, catering arrangements, event duration and budget directly with the venue team.
+
+Do not assume a particular guest capacity or package price without confirming it for your intended setup.
+
+## Questions to Ask Before Booking a Wedding Venue
+
+Before finalising your venue, ask these important questions:
+
+1. Is my preferred wedding date available?
+2. What is the complete venue rental fee?
+3. How many hours are included in the booking?
+4. Are indoor and outdoor spaces included?
+5. What is the maximum guest capacity for my preferred layout?
+6. Are tables and chairs included?
+7. Can we bring our own caterer and decorators?
+8. Is there a private bridal preparation room?
+9. Is setup and teardown assistance included?
+10. Is on-site parking available?
+11. Are there additional charges for extended hours?
+12. What is the deposit and cancellation policy?
+13. Can we schedule a venue tour before booking?
+14. When is the remaining payment due?
+
+Getting answers in writing can prevent misunderstandings later.
+
+Ready to explore the venue? [Contact Infinity at Rio Ranch](/contact) to check availability, request a customised quotation and schedule a tour.`,
+  },
+  {
     // Linear VEL-282. Edits from the source Google Doc: section numbering
     // dropped (the TOC is derived from the headings), the intro's H2 folded
     // into the intro and "Book Your Family Reunion Venue" into the closing
