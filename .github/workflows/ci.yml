@@ -1,0 +1,67 @@
+name: CI
+
+# Gate for every change. Vercel still builds and deploys `main` from Git on its
+# own — this workflow is the check that runs first, and the one to make
+# *required* in branch protection so a red build can't be merged.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# A newer push to the same branch supersedes the run in flight.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lint, typecheck & build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # The build executes app modules while prerendering, and src/lib/supabase.ts
+      # throws without these — same as on Vercel. Both are publishable values that
+      # ship in the browser bundle anyway; they live in repo secrets so the CI
+      # project can differ from production without a code change.
+      VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+      VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # prerender.mjs reads git history for sitemap <lastmod>; a shallow clone
+          # would stamp every page with the same date.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      # `build` runs tsc -b itself, so a separate typecheck step would only
+      # repeat it — but failing here first names the problem faster than a
+      # 3-minute build does.
+      - name: Typecheck
+        run: npx tsc -b
+
+      - name: Build (pull:content → vite → SSR → prerender)
+        run: npm run build
+
+      - name: Upload dist for inspection
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-on-failure
+          path: |
+            dist
+            .prerender
+          if-no-files-found: ignore
+          retention-days: 3

@@ -16,6 +16,22 @@ For backend/DB ops (schema, keys, new Supabase project) see `RUNBOOK.md`.
   `vercel.json`; everything else (`/admin`, `/invoice/:token`) falls through the
   catch-all rewrite to `/index.html` and resolves client-side. See `SEO.md`.
 
+## CI (GitHub Actions)
+`.github/workflows/ci.yml` runs lint, `tsc -b` and the full `npm run build`
+(including the prerender, which fails on error by design) on every pull request
+and every push to `main`. **Deploys are unchanged:** Vercel still builds `main`
+from Git; CI is the gate in front of it, not a second deploy path.
+
+One-time setup on the repo (`Velvo-media/Infinity-Rio-Ranch-website`):
+1. Settings → Secrets and variables → Actions → add `VITE_SUPABASE_URL` and
+   `VITE_SUPABASE_ANON_KEY` (same values as Vercel; the build needs them to prerender).
+2. Settings → Branches → protect `main` and require the **Lint, typecheck & build**
+   check, otherwise a red run is advisory only.
+
+Not automated, deliberately: Supabase migrations and the `send-invoice` /
+`public-agreement` edge functions are still applied by hand (`RUNBOOK.md`) — a
+merge shouldn't change the production database on its own.
+
 ## Required env vars (set in Vercel BEFORE deploying)
 `src/lib/supabase.ts` throws on load if either is missing — a missing var
 **white-screens the entire site**, not just the admin panel.
