@@ -15,6 +15,216 @@ import type { Post } from '@/lib/content-snapshot'
  */
 export const codePosts: Post[] = [
   {
+    // December 2026 batch (1 of 3). Drafted from the existing posts' structure:
+    // intro with the primary query bolded, "why" section, a what-to-look-for
+    // list, indoor vs. outdoor, a venue section built only from src/data/site.ts
+    // facts, a checklist and a questions list. No prices, discounts, distances
+    // or capacities are stated that site.ts doesn't carry. The TOC, FAQ block
+    // and closing CTA are rendered from the headings / faqs / ctaBody, so none
+    // of them is typed into the body.
+    slug: "winter-wedding-venue-near-austin",
+    title: "Winter Wedding Venue Near Austin, TX: How to Plan a Cozy Celebration in Central Texas",
+    excerpt: "Why couples choose a winter wedding near Austin, how to plan around earlier sunsets and cooler weather, what to look for in an indoor-outdoor venue and the questions to ask before you book.",
+    // DSC3705 is the timber ceremony pavilion under live oaks and string lights.
+    coverImage: "/assets/site/DSC3705.jpg",
+    coverAlt: "Timber ceremony pavilion under live oak trees and string lights at Infinity at Rio Ranch, a winter wedding venue in Liberty Hill near Austin, TX",
+    seoTitle: "Winter Wedding Venue Near Austin, TX | Infinity at Rio Ranch",
+    seoDescription: "Planning a winter wedding near Austin, TX? What to look for in a venue, from climate-controlled space to lighting, plus questions to ask before you book.",
+    category: "Venue planning",
+    tags: ["Winter weddings","Wedding venues","Austin weddings","Liberty Hill"],
+    primaryQuery: "Winter wedding venue near Austin",
+    author: '',
+    faqs: [
+      {
+        q: "Is winter a good time for a wedding near Austin, TX?",
+        a: "Many couples like Central Texas winters for their milder daytime temperatures compared with summer. Weather still varies, so choose a venue with a climate-controlled indoor space and a clear plan for cold or wet days.",
+      },
+      {
+        q: "What should I look for in a winter wedding venue?",
+        a: "Look for climate-controlled indoor space, good lighting for early sunsets, a weather backup for any outdoor plans, comfortable guest arrival and parking, and clear policies on vendors and event timing.",
+      },
+      {
+        q: "Does Infinity at Rio Ranch have an indoor space for winter weddings?",
+        a: "Yes. Infinity at Rio Ranch has a 2,600-square-foot climate-controlled indoor hall, alongside 12,400 square feet of outdoor space across two acres. Confirm the arrangement that suits your date and guest count with the venue team.",
+      },
+      {
+        q: "Can I hold my ceremony outdoors in winter?",
+        a: "It can work on a mild day, but it is wise to plan for a change. Ask the venue about its indoor backup option and when it expects you to make the final call about the ceremony location.",
+      },
+      {
+        q: "Does the venue have a bridal suite?",
+        a: "Yes. Private bridal suite access is included among the venue's amenities. Ask about access times and how it fits your wedding-day preparation schedule.",
+      },
+      {
+        q: "Can I bring my own caterer to a winter wedding?",
+        a: "Yes. Outside caterers and vendors are welcome at Infinity at Rio Ranch. Contact the venue to confirm the current vendor policies and any requirements that apply to your booking.",
+      },
+      {
+        q: "How far ahead should I book a winter wedding venue?",
+        a: "Start as soon as you have a preferred date and an alternative. Booking earlier gives you more choice of dates and more time to compare quotes, deposits and terms.",
+      },
+      {
+        q: "How do I check availability and pricing for a winter wedding?",
+        a: "Contact Infinity at Rio Ranch with your preferred date, an alternative date, your estimated guest count and your ceremony and reception plans. The team can discuss availability, arrange a tour and share current booking information.",
+      },
+    ],
+    ctaHeading: "Plan Your Winter Wedding Near Austin, TX",
+    ctaBody: "Just engaged, or already picking dates? Share your preferred wedding date, an alternative, your estimated guest count and your ceremony and reception plans with the team at Infinity at Rio Ranch in Liberty Hill. Ask about availability and current pricing, or arrange a tour to see the climate-controlled hall and the outdoor grounds for yourself.",
+    publishedAt: '2026-12-17T15:00:00.000Z',
+    updatedAt: '2026-12-17T15:00:00.000Z',
+    body: `The holidays are one of the most popular times of year to get engaged, and the first question after "yes" is usually "when?" For many couples in Central Texas, the answer is winter.
+
+A **winter wedding venue near Austin, TX** can give you milder daytime weather than a Texas summer, candlelit evenings, and a celebration that feels warm and intimate. It also asks you to plan a little differently: the days are shorter, the temperature can swing, and your indoor space matters more than it does in May.
+
+Located in Liberty Hill, **Infinity at Rio Ranch** pairs a 2,600-square-foot climate-controlled indoor hall with 12,400 square feet of outdoor space on two acres. **The short answer:** a winter wedding near Austin works well when your venue has a climate-controlled indoor space, a lighting plan for early sunsets, and a clear backup for any outdoor moment. Without those three, a mild forecast is the only thing standing between you and a cold, dark ceremony.
+
+This guide covers how to check each one, how to plan around the season, and the questions to ask before you book.
+
+## Why Couples Choose a Winter Wedding in Central Texas
+
+Winter is not the obvious choice for everyone, but it has real advantages for the right couple. It also has one trade-off that catches people out, which we get to in the next section.
+
+### More Comfortable Daytime Temperatures
+
+Central Texas summers are long and hot. A winter date can make outdoor photographs, a ceremony and guest arrival more comfortable, particularly for older relatives and young children. Weather still varies from one week to the next, so treat comfort as a likelihood rather than a promise.
+
+### An Intimate, Evening-Friendly Atmosphere
+
+Earlier sunsets suit string lights, candles and warm interior lighting. A reception that begins at dusk can feel naturally romantic without elaborate décor.
+
+### A Calendar With More Flexibility
+
+Some couples find it easier to secure a date they want outside the busiest wedding months. Availability depends entirely on the venue, so ask directly rather than assuming. You can also read our guide to [how much a wedding venue costs in Austin](/blog/wedding-venue-cost-austin-tx) to see how date and season can affect a quote.
+
+### A Natural Fit With Holiday Travel
+
+If family and friends already plan to travel around the holidays, a winter wedding can make it easier for them to attend. Share your date early so guests can book travel and accommodation.
+
+## What to Look for in a Winter Wedding Venue
+
+The trade-off is that winter takes away the margin for error a summer-evening outdoor plan never needed. A venue that handles the cold, the dark and the rain gracefully is the one to book, so check these in order of importance.
+
+### Climate-Controlled Indoor Space
+
+This is the single most important feature for a winter wedding. Confirm that the indoor space is climate-controlled and that it can comfortably hold your ceremony, your reception, or both if the weather turns.
+
+### A Plan for Cold and Wet Days
+
+Ask what happens if the weather does not cooperate. Find out the indoor backup arrangements for an outdoor ceremony and the date by which you need to decide.
+
+### Lighting for Shorter Days
+
+Sunset comes early in winter. Ask how the venue is lit after dark, where photographs can be taken in fading light, and whether your ceremony time should move earlier so the light works for you. If you are comparing ceremony settings, see [how to choose an outdoor wedding venue near Austin](/blog/outdoor-wedding-venue-near-austin).
+
+### Guest Comfort and Arrival
+
+Think about the walk from the car to the door. Confirm on-site parking, accessible routes and where guests can wait or warm up before the ceremony begins.
+
+### Preparation Space
+
+A private space for getting ready keeps the day calm. If the bridal suite matters to you, our guide to a [wedding venue with a bridal suite near Austin](/blog/wedding-venue-with-bridal-suite-near-austin) explains what to ask.
+
+### Catering and Vendor Policies
+
+Winter menus and drinks differ from summer ones, and your caterer may have preferences. Ask whether you can choose your own caterer and vendors, and what coordination the venue expects.
+
+### Pricing and Terms
+
+Request a written quote with a complete list of what is included. Ask whether pricing varies by date or day of the week, and read the deposit, payment and cancellation terms carefully.
+
+## Indoor, Outdoor or Both? Planning Around the Season
+
+The right mix depends on your guests and your date.
+
+### An Indoor Winter Wedding
+
+A fully indoor wedding removes the weather question. Look at the floor plan, seating, lighting, sound and dance space, and confirm the maximum capacity for your layout. A property's total area does not tell you how many guests can be seated comfortably.
+
+### An Outdoor Ceremony With an Indoor Reception
+
+This is a popular winter format. Guests gather outside for a short ceremony, then move indoors for dinner and dancing. Keep the ceremony brief, ask about the transition between spaces, and confirm the backup plan. Our [wedding reception venue guide](/blog/wedding-reception-venue-near-austin) covers how to think about the reception half.
+
+### A Winter Evening Outdoors
+
+An outdoor terrace with string lights can be lovely for photographs and socializing between moments of the day. Treat it as an addition to your indoor space rather than a replacement for it.
+
+## Why Consider Infinity at Rio Ranch for a Winter Wedding?
+
+Located at 326 Rio Pk Dr, Liberty Hill, Texas 78642, Infinity at Rio Ranch serves Liberty Hill and the wider Greater Austin area, including Georgetown, Leander and Cedar Park.
+
+### A Climate-Controlled Indoor Hall
+
+The 2,600-square-foot indoor hall is climate-controlled, which gives you a comfortable, weather-independent place for a reception or a backup ceremony. Discuss your guest count and preferred layout during a tour.
+
+### Outdoor Grounds to Explore
+
+The property includes 12,400 square feet of outdoor space across two acres. Ask which areas are available for a ceremony, photographs and guest mingling, and how the grounds are lit in the evening.
+
+### A String-Lit Outdoor Terrace
+
+The string-lit outdoor terrace suits the early dusk of a winter evening. Confirm the permitted uses and arrangements during your visit.
+
+### A Private Bridal Suite
+
+Private bridal suite access is included among the venue's amenities, so you have a dedicated place to prepare. Ask about access times for your wedding day.
+
+### Practical Amenities
+
+The venue's features and services include:
+
+- Tables and elegant seating
+- Setup and teardown by the team
+- Private bridal suite access
+- String-lit outdoor terrace
+- Ample on-site parking
+- Sound-ready indoor and outdoor spaces
+- Flexible, catering-friendly layouts
+- A dedicated day-of venue contact
+
+Confirm the exact inclusions and terms for your booking. [Browse the gallery](/gallery) to see the hall, the grounds and the terrace, or read more [about the venue](/about). If you are still deciding on an area, our guide to a [wedding venue in Liberty Hill, TX](/blog/wedding-venue-liberty-hill-tx) is a good next read.
+
+## A Winter Wedding Planning Timeline
+
+Work backward from your date.
+
+### As Soon as You Are Engaged
+
+Agree on a rough guest count and budget, choose a preferred date and an alternative, and shortlist venues.
+
+### Tour and Compare
+
+Visit your shortlisted venues, ideally at the time of day your ceremony would take place, so you can see the light. Ask each for a written quote using the same guest count and hours.
+
+### Book and Protect the Date
+
+Read the agreement before paying a deposit. Confirm the payment schedule, rescheduling terms and cancellation policy.
+
+### Build the Team
+
+Secure your caterer, photographer, entertainment and florist, and share your venue's vendor requirements with each of them.
+
+### The Final Weeks
+
+Confirm the guest count, the timeline, the weather backup and the details of arrival, parking and setup with the venue's day-of contact.
+
+## Questions to Ask Before Booking a Winter Wedding Venue
+
+1. Is our preferred date available, and what about our alternative?
+2. What is the maximum guest capacity for our layout?
+3. Is the indoor space climate-controlled?
+4. What is the backup plan for an outdoor ceremony, and when must we decide?
+5. How is the venue lit after dark?
+6. Can we use both indoor and outdoor spaces?
+7. Is a bridal suite included, and when can we access it?
+8. Can we bring our own caterer and vendors?
+9. What setup, teardown and event timing arrangements apply?
+10. Is on-site parking available for our guest count?
+11. What are the deposit, payment, cancellation and rescheduling terms?
+12. Can we arrange a tour before booking?
+
+Clear answers now save surprises later. When you are ready, [contact the team](/contact) with your preferred date, estimated guest count and ceremony and reception plans to check availability and current pricing.`,
+  },
+  {
     // Linear VEL-320. Edits from the source Google Doc: section numbers, the
     // A–E letters and the {#anchor} ids dropped from headings (the TOC and
     // ids are derived from the headings), "Plan Your Wedding at Infinity at
