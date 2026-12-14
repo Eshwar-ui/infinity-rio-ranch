@@ -225,6 +225,217 @@ Confirm the guest count, the timeline, the weather backup and the details of arr
 Clear answers now save surprises later. When you are ready, [contact the team](/contact) with your preferred date, estimated guest count and ceremony and reception plans to check availability and current pricing.`,
   },
   {
+    // December 2026 batch (2 of 3). Quinceañera is a birthday-style celebration
+    // with its own traditions; site.ts lists "Birthday & Anniversary" and
+    // "Cultural & Community Gathering" among the occasions hosted, and nothing
+    // claims the venue has hosted a quinceañera specifically — the copy asks the
+    // reader to confirm plans with the team.
+    slug: "quinceanera-venue-near-austin-tx",
+    title: "Quinceañera Venue Near Austin, TX: Plan a Celebration She Will Remember",
+    excerpt: "What to look for in a quinceañera venue near Austin — space for the family, the court and the dance floor, catering, décor, timeline and the questions to ask before you book.",
+    // DSC3674 is the empty indoor hall: herringbone floor, chandelier, open doors.
+    coverImage: "/assets/site/DSC3674.jpg",
+    coverAlt: "Empty indoor event hall with herringbone floor and chandelier at Infinity at Rio Ranch, a quinceañera venue in Liberty Hill near Austin, TX",
+    seoTitle: "Quinceañera Venue Near Austin, TX | Infinity at Rio Ranch",
+    seoDescription: "Looking for a quinceañera venue near Austin, TX? What to look for in space, catering, sound and timing, and how Infinity at Rio Ranch in Liberty Hill fits.",
+    category: "Event planning",
+    tags: ["Quinceañera","Birthday parties","Cultural celebrations","Liberty Hill"],
+    primaryQuery: "Quinceañera venue near Austin",
+    author: '',
+    faqs: [
+      {
+        q: "What should I look for in a quinceañera venue near Austin, TX?",
+        a: "Look for enough space for your guest list and dance floor, sound-ready rooms, a private place to change, catering flexibility, parking and clear event timing. Ask for a written quote that lists everything included.",
+      },
+      {
+        q: "Can I hold a quinceañera at Infinity at Rio Ranch?",
+        a: "Birthday and cultural celebrations are among the occasions Infinity at Rio Ranch hosts. Contact the team with your date, guest count and plans so they can confirm how the venue can support your quinceañera.",
+      },
+      {
+        q: "Is there space for a dance floor and the court of honor?",
+        a: "The venue has a 2,600-square-foot climate-controlled indoor hall and 12,400 square feet of outdoor space. Ask the team to confirm the layout for your guest count, the entrance, the waltz and the dancing.",
+      },
+      {
+        q: "Can we bring our own caterer?",
+        a: "Yes. The spaces are catering-friendly and outside caterers and vendors are welcome. Confirm the current vendor policies and any requirements with the venue.",
+      },
+      {
+        q: "Is there a private room for the quinceañera to get ready?",
+        a: "Private bridal suite access is included among the venue's amenities. Ask whether it can be used for a quinceañera and when it is available on the day.",
+      },
+      {
+        q: "Are tables and chairs provided?",
+        a: "Yes. Tables and elegant seating are included among the venue's amenities, along with setup and teardown by the venue team. Confirm what is included in your booking.",
+      },
+      {
+        q: "Can I bring my own DJ, photographer and décor?",
+        a: "Outside vendors are welcome at Infinity at Rio Ranch. Ask about decoration policies, setup times and sound arrangements, and share your vendors' requirements with the team early.",
+      },
+      {
+        q: "How do I check availability and pricing?",
+        a: "Contact Infinity at Rio Ranch with your preferred date, an alternative, your estimated guest count and your plans for the day. The team can discuss availability, arrange a tour and share current booking information.",
+      },
+    ],
+    ctaHeading: "Book Your Quinceañera Venue Near Austin, TX",
+    ctaBody: "Planning a quinceañera? Share your preferred date, estimated guest count, the size of your court and your plans for the ceremony, dinner and dancing with the team at Infinity at Rio Ranch in Liberty Hill. Ask about availability and current pricing, or arrange a tour to walk the hall and the grounds.",
+    publishedAt: '2026-12-22T13:00:00.000Z',
+    updatedAt: '2026-12-22T13:00:00.000Z',
+    body: `A quinceañera marks a young woman's fifteenth birthday and a moment her family has often been looking forward to for years. It brings together tradition, faith, music, food and a very large circle of relatives and friends.
+
+That mix is exactly why the venue matters. A **quinceañera venue near Austin, TX** has to handle a big guest list, a formal entrance, choreographed dances, a dinner and a dance floor, often in a single evening and often with several generations in the room.
+
+Located in Liberty Hill, **Infinity at Rio Ranch** hosts birthday and cultural celebrations on a two-acre property with a 2,600-square-foot climate-controlled indoor hall and 12,400 square feet of outdoor space. **The short answer:** choose a quinceañera venue by testing it against your own schedule for the day. It needs seated space for your full guest list plus a dance floor with room for the court, sound your DJ can use, a private place to change, and the freedom to bring your family's caterer.
+
+This guide shows how to run that test, how to plan the day, and what to ask before you book.
+
+## What a Quinceañera Asks of a Venue
+
+Families celebrate in different ways, so start with the shape of your own day. Many quinceañeras include some or all of the following:
+
+- A ceremony or blessing, sometimes at a church earlier in the day
+- A grand entrance for the quinceañera and her court
+- A formal waltz and other choreographed dances
+- A seated dinner or a large buffet
+- Speeches, toasts and a cake moment
+- Open dancing with a DJ or band
+- Photographs of the family, the court and the quinceañera
+
+Each of these has a practical need behind it, such as an entrance, floor space, sound, seating and time. Write down which ones matter to your family before you start touring. Then the real question becomes which of your venues can do all of them in one room without the evening feeling rushed.
+
+## What to Look for in a Quinceañera Venue
+
+### Space for Your Guest List
+
+Quinceañeras are often large. Begin with an honest guest count, including children, and ask the venue to confirm the maximum capacity for a seated dinner with a dance floor, not just standing room. The total square footage of a property does not tell you how many guests can sit comfortably.
+
+### A Dance Floor and a Clear Entrance
+
+The waltz and the court's choreography need room, and the entrance needs a clear path. Ask to see the room empty and imagine the layout: where the court enters, where the dance floor sits and how guests see it from their tables.
+
+### Sound and Lighting
+
+Music is central. Confirm the sound arrangements, whether your DJ or band can set up easily, and any volume or timing rules. If you are comparing rooms, see our guide to [choosing an event venue near Austin](/blog/event-venue-near-austin).
+
+### A Private Place to Get Ready
+
+The quinceañera and her court may change outfits and touch up between the ceremony, photographs and entrance. Ask whether there is a private space for that and when it is available.
+
+### Catering Flexibility
+
+Many families have a caterer they trust or a recipe they want on the table. Ask whether you can bring your own caterer, what the venue requires of vendors, and whether there are any beverage rules.
+
+### Décor and Personalization
+
+Themes, colors, balloons, flowers and backdrops make the day personal. Ask about decoration policies, permitted materials, setup times and any restrictions on candles or hanging items.
+
+### Parking and Accessibility
+
+With grandparents, young cousins and a large crowd arriving at once, parking and accessible routes matter. Confirm on-site parking for your expected guest count.
+
+### Pricing and Terms
+
+Request a written quote that lists the rental period, furniture, setup and teardown, vendor arrangements, additional charges, deposit, payment schedule and cancellation policy. Compare complete quotes, not headline prices.
+
+## Indoor, Outdoor or Both?
+
+### The Indoor Hall
+
+An indoor hall gives you a climate-controlled room for the dinner, the dances and the evening. It also protects the celebration from weather and keeps the sound and lighting under control.
+
+### Outdoor Space
+
+Outdoor areas are good for photographs, guests arriving, and moments between the ceremony and the dinner. Ask which areas are available and how they are lit after dark.
+
+### Using Both
+
+A venue with indoor and outdoor space lets you spread the day out. You might welcome guests and take photographs outside, then move indoors for dinner and the dance floor. Confirm the arrangement and the timing with the venue team.
+
+## Why Consider Infinity at Rio Ranch for a Quinceañera?
+
+Located at 326 Rio Pk Dr, Liberty Hill, Texas 78642, Infinity at Rio Ranch serves Liberty Hill, Georgetown, Leander, Cedar Park and the Greater Austin area.
+
+### A Climate-Controlled Indoor Hall
+
+The 2,600-square-foot hall is climate-controlled, which suits a dinner and a dance floor. Ask the team to walk through the layout for your guest count and your court.
+
+### Outdoor Grounds and a String-Lit Terrace
+
+The property has 12,400 square feet of outdoor space on two acres, plus a string-lit outdoor terrace that works well for photographs and an evening atmosphere. Confirm the permitted uses on your tour.
+
+### A Private Suite
+
+Private bridal suite access is included among the amenities. Ask whether it can be used as the quinceañera's preparation space and when it is available.
+
+### Tables, Seating and Setup
+
+Tables and elegant seating are included, along with setup and teardown by the team, which reduces some of the work on the day.
+
+### Catering-Friendly Layouts
+
+The spaces are catering-friendly and outside caterers and vendors are welcome, so you can work with the people your family already trusts.
+
+### Sound-Ready Spaces, Parking and a Day-Of Contact
+
+Both the indoor and outdoor spaces are sound-ready, there is ample on-site parking, and a dedicated day-of venue contact is among the amenities. Confirm how each applies to your event.
+
+[Browse the gallery](/gallery) to see the hall and grounds, or read about [birthday party venues near Austin](/blog/birthday-party-venue-near-austin) and [private event venues near Austin](/blog/private-event-venue-near-austin) for more on planning a family celebration.
+
+## How to Plan the Day
+
+### Start Six to Twelve Months Ahead
+
+Large family celebrations take time to organize. Choose a date and an alternative, and start touring early so you are not choosing from whatever is left.
+
+### Agree the Guest List and Budget
+
+Decide who is invited and what you can spend, and keep a contingency for the things nobody planned for.
+
+### Choose the Venue and Confirm the Date
+
+Compare written quotes made on the same guest count and hours, read the agreement, and confirm the deposit and cancellation terms.
+
+### Book Your Vendors
+
+Reserve your caterer, DJ, photographer, videographer and décor providers, and send each of them the venue's requirements.
+
+### Build the Timeline
+
+A simple schedule keeps a large evening on track:
+
+- Venue setup and vendor arrival
+- Guest arrival
+- Photographs
+- Grand entrance
+- Dinner
+- Waltz and choreographed dances
+- Toasts and cake
+- Open dancing
+- Closing and teardown
+
+Share it with the venue team and every vendor.
+
+### Confirm Everything in the Final Weeks
+
+Reconfirm the guest count, the timeline, the vendors' arrival times and the payment details in writing.
+
+## Questions to Ask Before Booking a Quinceañera Venue
+
+1. Is our preferred date available, and our alternative?
+2. What is the maximum capacity for a seated dinner with a dance floor?
+3. Where would the grand entrance and the dances take place?
+4. Can the quinceañera use a private space to get ready?
+5. Can we bring our own caterer, DJ, photographer and décor providers?
+6. What are the sound, music and event-timing rules?
+7. Are tables, chairs, setup and teardown included?
+8. What are the decoration policies?
+9. Is there enough on-site parking for our guests?
+10. What happens if the weather affects outdoor plans?
+11. What are the deposit, payment, cancellation and rescheduling terms?
+12. Can we tour the venue before booking?
+
+When you are ready, [contact the team](/contact) with your date, guest count, the size of your court and your plans for the day to request current pricing and availability or arrange a tour.`,
+  },
+  {
     // Linear VEL-320. Edits from the source Google Doc: section numbers, the
     // A–E letters and the {#anchor} ids dropped from headings (the TOC and
     // ids are derived from the headings), "Plan Your Wedding at Infinity at
