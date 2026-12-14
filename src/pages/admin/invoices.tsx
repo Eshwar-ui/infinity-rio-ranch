@@ -19,7 +19,8 @@ const rowTotal = (r: Row) => {
   return sub * (1 + (Number(r.tax_rate) || 0) / 100)
 }
 
-const rowAdvance = (r: Row) => Math.max(0, Number(r.advance_paid) || 0)
+const rowAdvance = (r: Row) =>
+  Math.max(0, Number(r.advance_paid) || 0, Number(r.amount_paid) || 0)
 
 export const AdminInvoices = () => {
   const navigate = useNavigate()

@@ -65,7 +65,7 @@ Deno.serve(async (req) => {
 
     const { data: inv, error } = await admin
       .from('invoices')
-      .select('client_id, number, client_name, client_email, issue_date, due_date, tax_rate, advance_paid, notes, public_token, invoice_items(description, qty, unit_price, sort), clients(name, event_date, event_type)')
+      .select('client_id, number, client_name, client_email, issue_date, due_date, tax_rate, advance_paid, amount_paid, notes, public_token, invoice_items(description, qty, unit_price, sort), clients(name, event_date, event_type)')
       .eq('id', id)
       .single()
     if (error || !inv) return json({ error: 'Invoice not found.' }, 404)
@@ -144,7 +144,9 @@ Deno.serve(async (req) => {
     // Mirrors computeTotals() in src/lib/invoice.ts — an advance over the total is
     // an overpayment to refund, never a negative amount due.
     const advance = Math.max(0, Number(inv.advance_paid) || 0)
-    const balance = Math.max(0, total - advance)
+    // Total amount paid includes the advance; the credit is the larger of the two.
+    const paid = Math.max(advance, Math.max(0, Number(inv.amount_paid) || 0))
+    const balance = Math.max(0, total - paid)
     /*
      * The first invoice for a booking is also the confirmation email: it is the
      * one that tells the couple the date is theirs, and the one that carries the
@@ -201,8 +203,9 @@ Deno.serve(async (req) => {
         <div style="text-align:right">Subtotal: ${money(subtotal)}</div>
         <div style="text-align:right">Tax (${Number(inv.tax_rate) || 0}%): ${money(tax)}</div>
         <div style="text-align:right;margin-top:6px">Total: ${money(total)}</div>
-        ${advance > 0 ? `
-        <div style="text-align:right">Advance paid: &minus; ${money(advance)}</div>
+        ${paid > 0 ? `
+        ${paid > advance && advance > 0 ? `<div style="text-align:right;font-size:11px;color:#a99a86">Includes advance of ${money(advance)}</div>` : ''}
+        <div style="text-align:right">${paid > advance ? 'Total amount paid' : 'Advance paid'}: &minus; ${money(paid)}</div>
         <div style="text-align:right;font-size:16px;color:#1a1512;margin-top:6px"><strong>Balance due: ${money(balance)}</strong></div>`
         : `<div style="text-align:right;font-size:16px;color:#1a1512;margin-top:6px"><strong>Amount due: ${money(total)}</strong></div>`}
       </div>

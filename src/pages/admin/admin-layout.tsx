@@ -2,6 +2,7 @@ import { NavLink, Navigate, Outlet, useLocation, useNavigate } from 'react-route
 
 import { supabase } from '@/lib/supabase'
 import { useAdmin } from '@/hooks/use-admin'
+import { useAdminTheme } from '@/hooks/use-admin-theme'
 import { CMS_TABS } from '@/pages/admin/cms-tabs'
 import { btnGhost, eyebrow } from '@/lib/admin-ui'
 
@@ -34,6 +35,7 @@ const NAV = [
  */
 export const RequireAdmin = () => {
   const { loading, session, isAdmin } = useAdmin()
+  useAdminTheme()
 
   if (loading) {
     return (

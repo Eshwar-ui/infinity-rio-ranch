@@ -10,6 +10,8 @@ export type InvoiceData = {
   tax_rate: number
   /** Deposit already taken, credited against the total. */
   advance_paid?: number | null
+  /** Everything received so far, advance included. Never less than the advance. */
+  amount_paid?: number | null
   notes?: string | null
   /** True when this invoice belongs to a booking with a rental agreement. */
   has_agreement?: boolean
@@ -30,6 +32,7 @@ export const computeTotals = (
   items: InvoiceItem[],
   taxRate: number,
   advancePaid: number = 0,
+  amountPaid: number = 0,
 ) => {
   const subtotal = items.reduce(
     (sum, i) => sum + (Number(i.qty) || 0) * (Number(i.unit_price) || 0),
@@ -38,7 +41,10 @@ export const computeTotals = (
   const tax = subtotal * ((Number(taxRate) || 0) / 100)
   const total = subtotal + tax
   const advance = Math.max(0, Number(advancePaid) || 0)
-  return { subtotal, tax, total, advance, balance: Math.max(0, total - advance) }
+  // Total amount paid includes the advance, so the credit is whichever is larger —
+  // adding them would count the deposit twice.
+  const paid = Math.max(advance, Math.max(0, Number(amountPaid) || 0))
+  return { subtotal, tax, total, advance, paid, balance: Math.max(0, total - paid) }
 }
 
 /** What `send-invoice` answers after a successful send. */

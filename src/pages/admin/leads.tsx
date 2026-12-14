@@ -42,7 +42,7 @@ const FILTERS: LeadStatus[] = ['new', 'read', 'replied', 'archived']
 const statusClass: Record<LeadStatus, string> = {
   new: 'bg-brass/15 text-brass2 border-brass/40',
   read: 'bg-cream/5 text-cream/70 border-line',
-  replied: 'bg-[#6a9a7a]/15 text-[#8fc0a0] border-[#6a9a7a]/40',
+  replied: 'bg-[#6a9a7a]/15 text-ok border-[#6a9a7a]/40',
   converted: 'bg-brass/25 text-brass2 border-brass',
   archived: 'bg-transparent text-muted/60 border-line',
 }

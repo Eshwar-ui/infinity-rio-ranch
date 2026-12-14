@@ -73,6 +73,10 @@
     --brass: #c9a86a;
     --brass2: #e2c690;
     --onbrass: #14100b;
+    /* Status text. Pale tints read on the dark panels; the light theme needs
+       deeper ones or they fall under AA on the cream background. */
+    --ok: #8fc0a0;
+    --danger: #eeb099;
     --footer-bg: #0b0906;
     --btn-outline: rgba(243, 237, 226, 0.35);
     --nav-scrolled: rgba(16, 14, 11, 0.85);
@@ -97,6 +101,8 @@
     --muted: rgba(43, 38, 32, 0.72);
     --line: rgba(43, 38, 32, 0.14);
     --onbrass: #fbf5ea;
+    --ok: #2d6a46;
+    --danger: #a4411f;
     --footer-bg: #ece1cf;
     --btn-outline: rgba(43, 38, 32, 0.28);
     --nav-scrolled: rgba(246, 240, 231, 0.85);

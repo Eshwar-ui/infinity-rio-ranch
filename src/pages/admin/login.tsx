@@ -5,8 +5,8 @@ import { ArrowLeft, Eye, EyeSlash } from '@phosphor-icons/react'
 import { supabase } from '@/lib/supabase'
 import { useAdmin } from '@/hooks/use-admin'
 import { SmartImage } from '@/components/ui/smart-image'
-import { ThemeProvider } from '@/components/layout/theme-provider'
-import { logoFor, useThemeStore } from '@/store/theme'
+import { useAdminTheme } from '@/hooks/use-admin-theme'
+import { logoFor } from '@/store/theme'
 import { btnPrimary, iconBtn } from '@/lib/admin-ui'
 
 /**
@@ -20,7 +20,7 @@ const loginField =
 
 export const AdminLogin = () => {
   const navigate = useNavigate()
-  const theme = useThemeStore((s) => s.theme)
+  useAdminTheme()
   const { session, isAdmin, loading } = useAdmin()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -64,15 +64,8 @@ export const AdminLogin = () => {
 
   return (
     <div className="admin-ui grid min-h-screen place-items-center bg-ink px-6">
-      {/*
-       * `/admin/login` sits outside RootLayout, so nothing had ever set
-       * <html data-theme> on a direct load — the page fell through to the dark
-       * `:root` tokens while the un-rehydrated store still read 'light'. Any
-       * logo picked from that store would have been the dark cutout on a dark
-       * page. Mounting the provider here makes the palette and the logo derive
-       * from the same value again, in both themes.
-       */}
-      <ThemeProvider />
+      {/* The admin is always light — see useAdminTheme. Not the stored public
+          theme, which this page used to rehydrate. */}
       <div className="w-full max-w-sm">
         {/*
          * The logo doubles as the way out of the admin area — this route is a
@@ -88,7 +81,7 @@ export const AdminLogin = () => {
             className="group inline-flex"
           >
             <SmartImage
-              src={logoFor(theme)}
+              src={logoFor('light')}
               alt="Infinity at Rio Ranch"
               sizes="96px"
               priority
@@ -136,7 +129,7 @@ export const AdminLogin = () => {
             </button>
           </div>
 
-          {error && <p className="text-[13px] text-[#e0916f]">{error}</p>}
+          {error && <p className="text-[13px] text-danger">{error}</p>}
 
           <button
             type="submit"

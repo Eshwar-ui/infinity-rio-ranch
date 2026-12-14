@@ -137,7 +137,7 @@ const Amount = ({
     <dd
       className={
         lead
-          ? `mt-0.5 text-[24px] font-semibold tracking-[-0.015em] ${settled ? 'text-[#8fc0a0]' : 'text-brass2'}`
+          ? `mt-0.5 text-[24px] font-semibold tracking-[-0.015em] ${settled ? 'text-ok' : 'text-brass2'}`
           : 'mt-0.5 text-[18px] font-medium text-cream'
       }
     >
@@ -206,7 +206,7 @@ export const AdminClientDetail = () => {
     supabase
       .from('invoices')
       .select(
-        'id, number, issue_date, due_date, tax_rate, advance_paid, public_token, invoice_items(qty, unit_price)',
+        'id, number, issue_date, due_date, tax_rate, advance_paid, amount_paid, public_token, invoice_items(qty, unit_price)',
       )
       .eq('client_id', id)
       .order('created_at', { ascending: false })
@@ -457,7 +457,7 @@ export const AdminClientDetail = () => {
                 </div>
               </div>
               {agreed > 0 && advance > agreed && (
-                <p className="text-[13px] text-[#e0916f]">
+                <p className="text-[13px] text-danger">
                   The advance is larger than the agreed amount — that&apos;s an overpayment to
                   refund, not a balance.
                 </p>
@@ -642,7 +642,7 @@ export const AdminClientDetail = () => {
                     </div>
                   )}
                   {agreed > 0 && advance > agreed && (
-                    <p className="mt-3 max-w-[68ch] text-[13px] leading-relaxed text-[#e0916f]">
+                    <p className="mt-3 max-w-[68ch] text-[13px] leading-relaxed text-danger">
                       The advance is larger than the agreed amount, so that is an overpayment to
                       refund, not a balance.
                     </p>

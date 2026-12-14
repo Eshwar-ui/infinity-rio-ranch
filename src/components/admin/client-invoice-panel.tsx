@@ -14,6 +14,7 @@ export type ClientInvoice = {
   due_date: string | null
   tax_rate: number | null
   advance_paid: number | null
+  amount_paid?: number | null
   public_token: string | null
   invoice_items: { qty: number; unit_price: number }[] | null
 }
@@ -48,6 +49,7 @@ const totalsOf = (inv: ClientInvoice) =>
     (inv.invoice_items ?? []).map((i) => ({ description: '', qty: i.qty, unit_price: i.unit_price })),
     Number(inv.tax_rate) || 0,
     Number(inv.advance_paid) || 0,
+    Number(inv.amount_paid) || 0,
   )
 
 /**
@@ -783,7 +785,7 @@ export const ClientInvoicePanel = ({
                   <button
                     onClick={() => removeItem(i)}
                     aria-label="Remove row"
-                    className="grid h-8 w-8 place-items-center rounded-md border border-[#e0916f]/45 bg-[#e0916f]/10 text-[18px] leading-none text-[#eeb099] shadow-[0_1px_0_rgba(0,0,0,0.2),0_2px_6px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40"
+                    className="grid h-8 w-8 place-items-center rounded-md border border-[#e0916f]/45 bg-[#e0916f]/10 text-[18px] leading-none text-danger shadow-[0_1px_0_rgba(0,0,0,0.2),0_2px_6px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40"
                   >
                     ×
                   </button>

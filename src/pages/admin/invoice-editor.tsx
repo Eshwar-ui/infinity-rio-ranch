@@ -26,6 +26,7 @@ type Form = {
   due_date: string
   tax_rate: string
   advance_paid: string
+  amount_paid: string
   notes: string
 }
 
@@ -52,6 +53,7 @@ export const InvoiceEditor = () => {
     due_date: '',
     tax_rate: '0',
     advance_paid: '0',
+    amount_paid: '0',
     notes: '',
   })
   const [items, setItems] = useState<InvoiceItem[]>([emptyItem()])
@@ -110,6 +112,7 @@ export const InvoiceEditor = () => {
         due_date: inv.due_date ?? '',
         tax_rate: String(inv.tax_rate ?? 0),
         advance_paid: String(inv.advance_paid ?? 0),
+        amount_paid: String(inv.amount_paid ?? 0),
         notes: inv.notes ?? '',
       })
       setNumber(inv.number)
@@ -131,14 +134,16 @@ export const InvoiceEditor = () => {
   const removeItem = (i: number) => setItems((prev) => prev.filter((_, idx) => idx !== i))
 
   const advancePaid = Number(form.advance_paid) || 0
+  const amountPaid = Number(form.amount_paid) || 0
   const data: InvoiceData = {
     number,
     ...form,
     tax_rate: Number(form.tax_rate) || 0,
     advance_paid: advancePaid,
+    amount_paid: amountPaid,
     items,
   }
-  const { total, balance } = computeTotals(items, Number(form.tax_rate) || 0, advancePaid)
+  const { total, balance } = computeTotals(items, Number(form.tax_rate) || 0, advancePaid, amountPaid)
 
   const save = async (): Promise<string | null> => {
     if (!form.client_name.trim()) {
@@ -154,6 +159,7 @@ export const InvoiceEditor = () => {
       due_date: form.due_date || null,
       tax_rate: Number(form.tax_rate) || 0,
       advance_paid: Math.max(0, Number(form.advance_paid) || 0),
+      amount_paid: Math.max(0, Number(form.amount_paid) || 0),
       client_id: clientId,
       notes: form.notes || null,
     }
@@ -272,9 +278,9 @@ export const InvoiceEditor = () => {
           <h1 className="mt-1 text-[18px] font-semibold tracking-[-0.01em] text-cream">
             {number ?? 'New invoice'}{' '}
             <span className="ml-2 text-[13px] text-brass2">{money(total)}</span>
-            {advancePaid > 0 && (
+            {Math.max(advancePaid, amountPaid) > 0 && (
               <span className="ml-2 text-[12px] text-muted">
-                · {money(balance)} due after advance
+                · {money(balance)} due after payments
               </span>
             )}
           </h1>
@@ -356,8 +362,37 @@ export const InvoiceEditor = () => {
               className={field}
             />
             <p className={hint}>
-              Deducted from the total as a credit. Prefilled from the client's advance —
-              clear it on a follow-up invoice so the same deposit isn't credited twice.
+              The deposit that held the date. Prefilled from the client's advance — clear it
+              on a follow-up invoice so the same deposit isn't credited twice.
+            </p>
+          </div>
+
+          <div>
+            <label className={label}>Total amount paid</label>
+            <div className="flex items-start gap-2">
+              <div className="min-w-0 flex-1">
+                <input
+                  type="number"
+                  min={0}
+                  step="0.01"
+                  value={form.amount_paid}
+                  onChange={(e) => set({ amount_paid: e.target.value })}
+                  className={field}
+                />
+              </div>
+              <button
+                type="button"
+                onClick={() => set({ amount_paid: String(Math.round(total * 100) / 100) })}
+                disabled={total <= 0}
+                className={`${btnSmall} shrink-0 py-2.5`}
+              >
+                Paid in full
+              </button>
+            </div>
+            <p className={hint}>
+              Everything received so far, advance included — enter the running total, not
+              just the latest payment. The balance due is the total minus the larger of
+              the two paid amounts.
             </p>
           </div>
 
@@ -402,7 +437,7 @@ export const InvoiceEditor = () => {
                   <button
                     onClick={() => removeItem(i)}
                     aria-label="Remove row"
-                    className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-[#e0916f]/45 bg-[#e0916f]/10 text-[#eeb099] shadow-[0_1px_0_rgba(0,0,0,0.2),0_2px_6px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40"
+                    className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-[#e0916f]/45 bg-[#e0916f]/10 text-danger shadow-[0_1px_0_rgba(0,0,0,0.2),0_2px_6px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40"
                   >
                     ×
                   </button>

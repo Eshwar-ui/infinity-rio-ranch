@@ -14,6 +14,8 @@ const config: Config = {
         brass: 'var(--brass)',
         brass2: 'var(--brass2)',
         onbrass: 'var(--onbrass)',
+        ok: 'var(--ok)',
+        danger: 'var(--danger)',
       },
       fontFamily: {
         sans: ['Jost', 'system-ui', 'sans-serif'],

@@ -28,7 +28,7 @@ export type VendorAgreement = {
 /** Colour per service, so the list reads as categories rather than as text. */
 export const serviceClass: Record<ServiceType, string> = {
   catering: 'bg-brass/15 text-brass2 border-brass/40',
-  decor: 'bg-[#6a9a7a]/15 text-[#8fc0a0] border-[#6a9a7a]/40',
+  decor: 'bg-[#6a9a7a]/15 text-ok border-[#6a9a7a]/40',
   dj: 'bg-[#7d8fb3]/15 text-[#9fb0d0] border-[#7d8fb3]/40',
   event_manager: 'bg-[#c08a9a]/15 text-[#d6a3b1] border-[#c08a9a]/40',
 }

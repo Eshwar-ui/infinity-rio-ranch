@@ -38,7 +38,7 @@ export const btnQuiet =
 
 /** Destructive inline action. */
 export const btnDanger =
-  'inline-flex min-h-10 items-center justify-center rounded-md border border-[#e0916f]/45 bg-[#e0916f]/10 px-4 py-2 text-[13px] font-semibold text-[#eeb099] shadow-[0_2px_0_rgba(0,0,0,0.2),0_3px_8px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40'
+  'inline-flex min-h-10 items-center justify-center rounded-md border border-[#e0916f]/45 bg-[#e0916f]/10 px-4 py-2 text-[13px] font-semibold text-danger shadow-[0_2px_0_rgba(0,0,0,0.2),0_3px_8px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40'
 
 /** Compact raised control for action rows and inline toolbars. */
 export const btnSmall =
@@ -54,7 +54,7 @@ export const iconBtn =
 
 /** Icon-only destructive action. Same rules. */
 export const iconBtnDanger =
-  'grid h-10 w-10 place-items-center rounded-md border border-[#e0916f]/35 bg-[#e0916f]/10 text-[#eeb099] shadow-[0_2px_0_rgba(0,0,0,0.2),0_3px_8px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40'
+  'grid h-10 w-10 place-items-center rounded-md border border-[#e0916f]/35 bg-[#e0916f]/10 text-danger shadow-[0_2px_0_rgba(0,0,0,0.2),0_3px_8px_rgba(0,0,0,0.1)] transition-all hover:-translate-y-px hover:border-[#e0916f] hover:bg-[#e0916f]/20 active:translate-y-0 active:shadow-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e0916f]/40'
 
 /** Page heading in a view's top bar. */
 export const pageTitle = 'text-[22px] font-semibold tracking-[-0.01em] text-cream'

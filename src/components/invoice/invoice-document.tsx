@@ -8,11 +8,17 @@ const fmt = (d?: string | null) =>
 /** White, print-ready invoice. Reused by the admin preview and the public page. */
 export const InvoiceDocument = ({ data }: { data: InvoiceData }) => {
   const contact = useContact()
-  const { subtotal, tax, total, advance, balance } = computeTotals(
+  const { subtotal, tax, total, advance, paid, balance } = computeTotals(
     data.items,
     data.tax_rate,
     Number(data.advance_paid) || 0,
+    Number(data.amount_paid) || 0,
   )
+  // Two rows only when they differ — otherwise "Advance" and "Total paid" would
+  // print the same figure twice.
+  const showAdvanceRow = advance > 0 && paid > advance
+
+  const paidInFull = paid > 0 && total > 0 && balance === 0
 
   return (
     <div className="invoice-print relative isolate mx-auto max-w-[820px] overflow-hidden bg-white p-[clamp(24px,5vw,56px)] font-sans text-[#2a2320] shadow-sm print:shadow-none">
@@ -111,7 +117,7 @@ export const InvoiceDocument = ({ data }: { data: InvoiceData }) => {
           </div>
           <div
             className={`mt-1 flex justify-between border-t-2 border-[#e6ddcf] py-2.5 font-semibold text-[#1a1512] ${
-              advance > 0 ? 'text-[14px]' : 'text-[16px]'
+              paid > 0 ? 'text-[14px]' : 'text-[16px]'
             }`}
           >
             <span>Total</span>
@@ -119,14 +125,20 @@ export const InvoiceDocument = ({ data }: { data: InvoiceData }) => {
           </div>
           {/* Only shown once a deposit exists — a "Balance due" line equal to the
               total reads like a second charge on a fully-unpaid invoice. */}
-          {advance > 0 && (
+          {paid > 0 && (
             <>
               <div className="flex justify-between py-1.5 text-[#6b6155]">
-                <span>Advance paid</span>
-                <span>− {money(advance)}</span>
+                <span>{advance === paid ? 'Advance paid' : 'Total amount paid'}</span>
+                <span>− {money(paid)}</span>
               </div>
+              {showAdvanceRow && (
+                <div className="flex justify-between pb-1.5 text-[11px] text-[#a99a86]">
+                  <span>Includes advance</span>
+                  <span>{money(advance)}</span>
+                </div>
+              )}
               <div className="mt-1 flex justify-between border-t border-[#e6ddcf] py-2.5 text-[16px] font-semibold text-[#1a1512]">
-                <span>Balance due</span>
+                <span>{paidInFull ? 'Paid in full' : 'Balance due'}</span>
                 <span>{money(balance)}</span>
               </div>
             </>

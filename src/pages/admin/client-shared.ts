@@ -34,14 +34,14 @@ export const PAYMENT_STATUSES: PaymentStatus[] = ['unpaid', 'partial', 'paid']
 
 export const statusClass: Record<ClientStatus, string> = {
   booked: 'bg-brass/15 text-brass2 border-brass/40',
-  completed: 'bg-[#6a9a7a]/15 text-[#8fc0a0] border-[#6a9a7a]/40',
+  completed: 'bg-[#6a9a7a]/15 text-ok border-[#6a9a7a]/40',
   cancelled: 'bg-transparent text-muted/60 border-line',
 }
 
 export const paymentClass: Record<PaymentStatus, string> = {
-  unpaid: 'bg-[#d98a6a]/10 text-[#d98a6a] border-[#d98a6a]/40',
+  unpaid: 'bg-[#d98a6a]/10 text-danger border-[#d98a6a]/40',
   partial: 'bg-brass/15 text-brass2 border-brass/40',
-  paid: 'bg-[#6a9a7a]/15 text-[#8fc0a0] border-[#6a9a7a]/40',
+  paid: 'bg-[#6a9a7a]/15 text-ok border-[#6a9a7a]/40',
 }
 
 export const fmtDate = (iso: string) =>
