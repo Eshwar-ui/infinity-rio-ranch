@@ -436,6 +436,168 @@ Reconfirm the guest count, the timeline, the vendors' arrival times and the paym
 When you are ready, [contact the team](/contact) with your date, guest count, the size of your court and your plans for the day to request current pricing and availability or arrange a tour.`,
   },
   {
+    // December 2026 batch (3 of 3). Completes the location cluster next to
+    // Liberty Hill and Georgetown. No drive times are stated — the post tells
+    // couples to check them for their own guests instead.
+    slug: "wedding-venue-near-leander-cedar-park-tx",
+    title: "Wedding Venue Near Leander and Cedar Park, TX: Why Couples Look to Liberty Hill",
+    excerpt: "Searching for a wedding venue near Leander or Cedar Park? How to compare drive times, guest capacity, indoor and outdoor space and costs, and what Liberty Hill offers.",
+    // DSC3707 is the open lawn under live oaks and string lights, hall beyond.
+    coverImage: "/assets/site/DSC3707.jpg",
+    coverAlt: "Open lawn under live oak trees and string lights leading to the event hall at Infinity at Rio Ranch, a wedding venue near Leander and Cedar Park, TX",
+    seoTitle: "Wedding Venue Near Leander & Cedar Park, TX | Rio Ranch",
+    seoDescription: "Wedding venue near Leander or Cedar Park, TX? Compare drive times, indoor and outdoor space, amenities and costs at Infinity at Rio Ranch in Liberty Hill.",
+    category: "Venue planning",
+    tags: ["Wedding venues","Leander","Cedar Park","Liberty Hill"],
+    primaryQuery: "Wedding venue near Leander and Cedar Park TX",
+    author: '',
+    faqs: [
+      {
+        q: "Is there a wedding venue near Leander and Cedar Park, TX?",
+        a: "Infinity at Rio Ranch is in Liberty Hill and serves Leander, Cedar Park, Georgetown and the Greater Austin area. Check the actual drive from your guests' homes and hotels before deciding.",
+      },
+      {
+        q: "How do I compare wedding venues in different Austin-area towns?",
+        a: "Compare guest capacity, indoor and outdoor space, amenities, vendor policies and written quotes made on the same guest count and hours. Then check the real drive times for the people who matter most to your day.",
+      },
+      {
+        q: "Does Infinity at Rio Ranch have indoor and outdoor spaces?",
+        a: "Yes. The venue has a 2,600-square-foot climate-controlled indoor hall and 12,400 square feet of outdoor space across two acres. Confirm the arrangement for your guest count with the team.",
+      },
+      {
+        q: "Can I host both my ceremony and reception there?",
+        a: "It depends on the layout, availability and event arrangements. Discuss your preferred ceremony and reception schedule with the venue team to confirm.",
+      },
+      {
+        q: "Can I bring my own caterer?",
+        a: "Yes. Outside caterers and vendors are welcome at Infinity at Rio Ranch. Confirm the current vendor policies and any requirements with the venue.",
+      },
+      {
+        q: "Is there parking for my guests?",
+        a: "Yes. Infinity at Rio Ranch has ample on-site parking. If you are expecting a large guest list, confirm the arrangement for your numbers.",
+      },
+      {
+        q: "What amenities are included?",
+        a: "Amenities include tables and elegant seating, setup and teardown by the team, private bridal suite access, a string-lit outdoor terrace, sound-ready indoor and outdoor spaces and a dedicated day-of venue contact. Confirm the inclusions for your booking.",
+      },
+      {
+        q: "How do I check availability and pricing?",
+        a: "Contact Infinity at Rio Ranch with your preferred date, an alternative, your estimated guest count and your ceremony and reception plans. The team can discuss availability, arrange a tour and share current booking information.",
+      },
+    ],
+    ctaHeading: "Book a Wedding Venue Near Leander and Cedar Park, TX",
+    ctaBody: "Comparing wedding venues around Leander, Cedar Park and Liberty Hill? Share your preferred date, estimated guest count and ceremony and reception plans with the team at Infinity at Rio Ranch, ask about availability and current pricing, or arrange a tour to see whether it suits your celebration.",
+    publishedAt: '2026-12-29T15:00:00.000Z',
+    updatedAt: '2026-12-29T15:00:00.000Z',
+    body: `If you live in Leander or Cedar Park, you know how quickly the northwest side of the Austin area has grown. Couples from those towns often start their search close to home and then widen it, looking for more space, more outdoor room, or a different feel from the busiest parts of town.
+
+If you are searching for a **wedding venue near Leander and Cedar Park, TX**, one place to add to your shortlist is **Infinity at Rio Ranch** in Liberty Hill, a two-acre venue with a 2,600-square-foot climate-controlled indoor hall and 12,400 square feet of outdoor space.
+
+**The short answer:** compare venues across Leander, Cedar Park and Liberty Hill on the drive your own guests would make, the seating capacity for your layout, and a written quote on the same guest count and hours. A town name on a listing tells you none of those.
+
+This guide explains how to run that comparison and where Liberty Hill fits in.
+
+## Why Couples Look Beyond Their Own Town
+
+### More Room to Work With
+
+Smaller or in-town venues can limit your guest count, layout or outdoor options. Looking a little further can open up more space for the ceremony, the reception and the photographs.
+
+### A Quieter Setting
+
+Some couples want a celebration that feels set apart from everyday traffic and errands. A property with grounds and mature trees can give that feeling.
+
+### Guests Who Come From Several Directions
+
+Your guest list probably includes people from Leander, Cedar Park, Georgetown, Austin and further away. A venue within reach of several of those areas can be a practical middle ground. Our guide to a [wedding venue near Georgetown, TX](/blog/wedding-venue-near-georgetown-tx) takes the same approach from the north.
+
+## How to Compare Wedding Venues Across the Area
+
+Two venues can look identical online and feel completely different to a guest driving in from Cedar Park after work. These checks separate them.
+
+### Check Real Drive Times
+
+Do not rely on a town name. Look up the route from your family's homes and from the hotels your guests will use, at the time of day your ceremony would start. Ask your closest relatives what they would find reasonable.
+
+### Compare Capacity for Your Layout
+
+Ask each venue for the maximum number of guests it can seat for your ceremony and your dinner with a dance floor. Total square footage is not seating capacity.
+
+### Look at Indoor and Outdoor Space Together
+
+Central Texas weather changes, so a venue should give you a comfortable indoor option as well as outdoor space. See our guide to [choosing an outdoor wedding venue near Austin](/blog/outdoor-wedding-venue-near-austin) for what to ask about shade, lighting and backup plans.
+
+### Ask What Is Included
+
+Some venues include tables, chairs and setup, while others charge separately. Request an itemized list before you compare prices.
+
+### Understand Vendor Policies
+
+Find out whether you can choose your own caterer, photographer and decorator, and what the venue requires of them.
+
+### Compare Total Cost
+
+Ask for written quotes on the same guest count and hours, and include deposits, payment schedule and cancellation terms. Our [wedding venue cost guide for Austin](/blog/wedding-venue-cost-austin-tx) explains the pricing models and hidden costs to look for.
+
+## Why Consider Infinity at Rio Ranch?
+
+Located at 326 Rio Pk Dr, Liberty Hill, Texas 78642, Infinity at Rio Ranch serves Liberty Hill, Leander, Cedar Park, Georgetown and the Greater Austin area.
+
+### A Climate-Controlled Indoor Hall
+
+The 2,600-square-foot indoor hall gives you a weather-independent place for a reception or a backup ceremony. Ask the team to confirm the layout for your guest count.
+
+### Two Acres of Grounds
+
+The property includes 12,400 square feet of outdoor space. Ask which areas are available for a ceremony, photographs and guests to gather.
+
+### A String-Lit Outdoor Terrace
+
+The string-lit terrace is worth seeing in the evening. Confirm the permitted uses and setup on your tour.
+
+### A Private Bridal Suite
+
+Private bridal suite access is included among the venue's amenities. Our guide to a [wedding venue with a bridal suite near Austin](/blog/wedding-venue-with-bridal-suite-near-austin) lists what to ask.
+
+### Practical Amenities
+
+The venue's features and services include:
+
+- Tables and elegant seating
+- Setup and teardown by the team
+- Private bridal suite access
+- String-lit outdoor terrace
+- Ample on-site parking
+- Sound-ready indoor and outdoor spaces
+- Flexible, catering-friendly layouts
+- A dedicated day-of venue contact
+
+Outside caterers and vendors are welcome. Confirm the exact inclusions and policies for your booking. [Browse the gallery](/gallery) to see the spaces, or read more [about the venue](/about). For the full picture of the area, our guide to a [wedding venue in Liberty Hill, TX](/blog/wedding-venue-liberty-hill-tx) goes further.
+
+## A Short Checklist Before You Visit
+
+- A preferred date and an alternative
+- An estimated guest count
+- A list of what is most important: indoor space, outdoor space, catering freedom, preparation space
+- Addresses of your guests' main hotels and homes
+- Your budget, including a contingency
+
+## Questions to Ask Before Booking
+
+1. Is our preferred date available, and our alternative?
+2. What is the maximum capacity for our ceremony and reception layout?
+3. Can we use both indoor and outdoor spaces?
+4. What amenities and services are included?
+5. Can we bring our own caterer and vendors?
+6. What are the setup, teardown and event timing arrangements?
+7. What happens if the weather affects outdoor plans?
+8. Is there enough on-site parking for our guests?
+9. What are the deposit, payment, cancellation and rescheduling terms?
+10. Can we tour before booking?
+
+When you are ready, [contact the team](/contact) with your date, guest count and plans to check availability and current pricing, or schedule a tour.`,
+  },
+  {
     // Linear VEL-320. Edits from the source Google Doc: section numbers, the
     // A–E letters and the {#anchor} ids dropped from headings (the TOC and
     // ids are derived from the headings), "Plan Your Wedding at Infinity at
