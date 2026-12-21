@@ -12,6 +12,11 @@ import type { Post } from '@/lib/content-snapshot'
  * There is no stamp_published_at() trigger here, so publishedAt is fixed by
  * hand and never changes; bump updatedAt when the content is edited — it is
  * the sitemap's <lastmod>.
+ *
+ * publishedAt is also the go-live time: a code post whose publishedAt is still
+ * in the future is withheld everywhere (see `isDue`). Appearing is a rebuild,
+ * so .github/workflows/scheduled-publish.yml pings the Vercel deploy hook in
+ * the hour a post falls due. Set publishedAt to the moment you want it live.
  */
 export const codePosts: Post[] = [
   {
@@ -1766,10 +1771,22 @@ Take time to compare the details before paying a deposit. When you're ready, [co
   },
 ]
 
-/** DB posts plus the code posts whose slug the DB doesn't have, newest first. */
+/**
+ * A code post is live once its publishedAt has passed. No date (or an
+ * unparseable one) counts as live — withholding on bad data would hide a post
+ * with no sign why. The comparison is on the instant, not the string.
+ */
+export const isDue = (p: Post, now: number = Date.now()): boolean => {
+  if (!p.publishedAt) return true
+  const t = Date.parse(p.publishedAt)
+  return Number.isNaN(t) || t <= now
+}
+
+/** DB posts plus the due code posts whose slug the DB doesn't have, newest first. */
 export const withCodePosts = (dbPosts: Post[]): Post[] => {
   const taken = new Set(dbPosts.map((p) => p.slug))
-  return [...dbPosts, ...codePosts.filter((p) => !taken.has(p.slug))].sort((a, b) =>
+  const now = Date.now()
+  return [...dbPosts, ...codePosts.filter((p) => !taken.has(p.slug) && isDue(p, now))].sort((a, b) =>
     (b.publishedAt ?? '').localeCompare(a.publishedAt ?? ''),
   )
 }

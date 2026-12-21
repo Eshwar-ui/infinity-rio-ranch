@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
-import { codePosts, withCodePosts } from '@/data/code-posts'
+import { codePosts, isDue, withCodePosts } from '@/data/code-posts'
 import { DEFAULT_COPY } from '@/data/copy'
 import {
   SEEDED_COPY,
@@ -303,7 +303,7 @@ export const usePost = (slug: string | undefined): { post?: Post; loading: boole
         if (!active) return
         if (!error && data) setPost(mapPostRow(data))
         // No DB row: a post defined in code still exists.
-        else if (!error && !data) setPost(codePosts.find((p) => p.slug === slug))
+        else if (!error && !data) setPost(codePosts.find((p) => p.slug === slug && isDue(p)))
         setLoading(false)
       })
     return () => {

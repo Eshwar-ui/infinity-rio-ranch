@@ -1,0 +1,62 @@
+name: Scheduled publish
+
+# Code posts (src/data/code-posts.ts) go live when their publishedAt passes, but
+# a post only *appears* on a rebuild. This pings the Vercel deploy hook in the
+# hour a post falls due, and does nothing otherwise, so it doesn't burn a build
+# every hour. Needs the repo secret VERCEL_DEPLOY_HOOK_URL (Vercel project ->
+# Settings -> Git -> Deploy Hooks, branch main). Keep the hook out of the repo
+# and out of any VITE_ var.
+
+on:
+  schedule:
+    # Hourly, a few minutes past, so a post dated on the hour is already due.
+    - cron: '7 * * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Redeploy even if no post fell due in the last hour
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    name: Redeploy if a post fell due
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Did a post fall due?
+        id: due
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          node <<'JS' >> "$GITHUB_OUTPUT"
+          const fs = require('fs')
+          const src = fs.readFileSync('src/data/code-posts.ts', 'utf8')
+          const now = Date.now()
+          // 70 min, not 60: GitHub delays scheduled runs, and a window equal to
+          // the interval would drop a post that falls between two late runs.
+          const WINDOW = 70 * 60 * 1000
+          const times = [...src.matchAll(/publishedAt:\s*['"]([^'"]+)['"]/g)]
+            .map((m) => Date.parse(m[1]))
+            .filter((t) => !Number.isNaN(t))
+          const due = times.filter((t) => t <= now && now - t < WINDOW)
+          const force = process.env.FORCE === 'true'
+          console.log(`deploy=${force || due.length > 0}`)
+          console.error(`${due.length} post(s) fell due in the last 70 min; force=${force}`)
+          JS
+
+      - name: Trigger Vercel deploy
+        if: steps.due.outputs.deploy == 'true'
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::VERCEL_DEPLOY_HOOK_URL secret is not set"
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST "$HOOK"

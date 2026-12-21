@@ -80,6 +80,12 @@ Supabase backend, deployed to Vercel.
   - **`vercel.json` gets one pattern rewrite, `/blog/:slug`**, not one per post.
     An unpublished slug matches no file and falls through to `404.html` — that's
     the design, not a gap. `assertRewritesCoverRoutes` knows about the pattern.
+  - **Code posts (`src/data/code-posts.ts`) are scheduled by `publishedAt`.**
+    `withCodePosts`/`isDue` withhold any whose `publishedAt` is in the future, in
+    the snapshot and in the browser. Appearing still takes a rebuild, so
+    `.github/workflows/scheduled-publish.yml` runs hourly and pings the Vercel
+    deploy hook (repo secret `VERCEL_DEPLOY_HOOK_URL`) only in the hour a post
+    falls due. DB posts are not filtered — the admin publish toggle owns those.
   - **Post `lastmod` comes from `updated_at`, not git.** There is no
     `src/pages/blog/<slug>.tsx`, so `gitLastModified()` returns null for posts;
     `sitemapEntries()` carries the DB value and the prerenderer prefers it.
