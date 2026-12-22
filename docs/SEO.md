@@ -690,3 +690,7 @@ curl -o /dev/null -s -w '%{http_code}\n' https://www.infinityrioranch.com/admin/
   run by hand once, followed by a deploy.
 - Still needs the owner: real testimonials, capacity, prices, opening hours, map
   pin (`venueGeo()`), and bridal suite and terrace photos.
+- Admin photo uploads are resized to 1600px in the browser (`lib/shrink-image.ts`).
+  Ten camera originals already in Storage (~25 MB on `/gallery`) have optimised
+  copies in `public/assets/site/gallery`; the SQL file above points the rows at them.
+- The `/contact` map mounts through `useNearViewport`.

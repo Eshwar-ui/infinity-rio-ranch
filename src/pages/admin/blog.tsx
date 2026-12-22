@@ -3,6 +3,7 @@ import { Plus, Trash, CaretUp, CaretDown } from '@phosphor-icons/react'
 import { toast } from 'sonner'
 
 import { supabase } from '@/lib/supabase'
+import { shrinkImage } from '@/lib/shrink-image'
 import {
   btnDanger,
   btnGhost,
@@ -181,8 +182,9 @@ export const AdminBlog = () => {
 
   const patch = (changes: Row) => setDraft((d) => (d ? { ...d, ...changes } : d))
 
-  const uploadCover = async (file: File) => {
+  const uploadCover = async (original: File) => {
     setUploading(true)
+    const file = await shrinkImage(original)
     const safe = file.name.replace(/[^a-zA-Z0-9._-]/g, '')
     const path = `blog/${crypto.randomUUID()}-${safe}`
     // Reuses the public `gallery` bucket — it already has the right policies,

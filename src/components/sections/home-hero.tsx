@@ -82,7 +82,7 @@ export const HomeHero = () => {
             <SmartImage
               src={logoFor('dark')}
               alt="Infinity at Rio Ranch"
-              sizes="(max-width: 1233px) 30vw, 370px"
+              sizes="clamp(240px, 30vw, 370px)"
               priority
               className="block h-auto w-[clamp(240px,30vw,370px)] opacity-0 [filter:drop-shadow(0_30px_84px_rgba(0,0,0,0.62))]"
               style={rise(0.4)}

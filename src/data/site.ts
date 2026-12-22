@@ -94,7 +94,7 @@ const gallerySource = [
   {
     l: 'Floral Details',
     c: 'details',
-    url: 'https://xmnneacpgjwaihwcvayx.supabase.co/storage/v1/object/public/gallery/4f733012-9550-4a8e-8f59-e5424fc632f8-DSC03058.jpg',
+    url: '/assets/site/gallery/DSC03058.jpg',
   },
   { l: 'Twilight Toast', c: 'outdoor', n: 18 },
 ] as const
