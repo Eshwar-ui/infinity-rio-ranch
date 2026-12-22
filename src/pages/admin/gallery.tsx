@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { toast } from 'sonner'
 
 import { supabase } from '@/lib/supabase'
+import { shrinkImage } from '@/lib/shrink-image'
 import { btnDanger, btnPrimary, btnQuiet, field, label, pageTitle } from '@/lib/admin-ui'
 import { Select } from '@/components/ui/select'
 
@@ -45,8 +46,9 @@ export const AdminGallery = () => {
     sort: rows.length,
   })
 
-  const uploadFile = async (file: File) => {
+  const uploadFile = async (original: File) => {
     setUploading(true)
+    const file = await shrinkImage(original)
     const safe = file.name.replace(/[^a-zA-Z0-9._-]/g, '')
     const path = `${crypto.randomUUID()}-${safe}`
     const { error } = await supabase.storage.from('gallery').upload(path, file)

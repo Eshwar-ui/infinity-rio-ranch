@@ -95,7 +95,7 @@ export const BlogPage = () => {
     <div className="page-enter">
       <PageHero
         eyebrow="Guides & stories"
-        title="The Blog"
+        title="Wedding & Event Planning Guides"
         crumb="Blog"
         image={venueImg(4)}
       />
