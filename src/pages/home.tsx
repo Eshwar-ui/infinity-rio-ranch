@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 
-import { useContact, useCopy, useEvents, useGallery } from '@/hooks/use-site-content'
+import { useContact, useCopy, useEvents, useGallery, usePosts } from '@/hooks/use-site-content'
 import { Button } from '@/components/ui/button'
 import { SectionHeading } from '@/components/ui/section-heading'
 import { Reveal } from '@/components/effects/reveal'
@@ -11,6 +11,17 @@ import { HomeHero } from '@/components/sections/home-hero'
 import { Testimonials } from '@/components/sections/testimonials'
 import { Polaroid } from '@/components/ui/polaroid'
 import { SmartImage } from '@/components/ui/smart-image'
+
+/** Event guides linked under the event cards; a slug with no published post is skipped. */
+const EVENT_GUIDES = [
+  ['wedding-venue-liberty-hill-tx', 'Weddings in Liberty Hill'],
+  ['luxury-wedding-venue-near-austin', 'Luxury weddings'],
+  ['wedding-venue-with-bridal-suite-near-austin', 'Bridal suites'],
+  ['corporate-event-venue-near-austin', 'Corporate events'],
+  ['birthday-party-venue-near-austin', 'Birthday parties'],
+  ['family-reunion-venue-near-austin', 'Family reunions'],
+  ['wedding-venue-cost-austin-tx', 'Venue costs'],
+]
 
 const WELCOME_IMG = '/assets/site/wed.jpg'
 const WELCOME_INSET = '/assets/site/DSC3669-2.jpg'
@@ -66,6 +77,8 @@ export const HomePage = () => {
   const contact = useContact()
   const events = useEvents()
   const previewTiles = useGallery().slice(0, 8)
+  const posts = usePosts()
+  const guides = EVENT_GUIDES.filter(([slug]) => posts.some((p) => p.slug === slug))
   return (
   <div className="page-enter">
     <HomeHero />
@@ -91,14 +104,14 @@ export const HomePage = () => {
         <Reveal delay={0.12} className="relative pb-10 pl-10 md:pb-0">
           <Polaroid
             src={WELCOME_IMG}
-            alt="Wedding ceremony on the lawn at Infinity at Rio Ranch, Liberty Hill, TX"
+            alt="Sunlight through the oak trees on the lawn at Infinity at Rio Ranch, Liberty Hill, TX"
             caption={t('home.welcome.caption')}
             rotate={-3}
             className="mx-auto w-full max-w-[420px]"
           />
           <Polaroid
             src={WELCOME_INSET}
-            alt="The grand reception hall set for dinner at Infinity at Rio Ranch"
+            alt="The indoor reception hall with herringbone floor and chandelier at Infinity at Rio Ranch"
             rotate={5}
             aspect="aspect-square"
             className="absolute -bottom-2 -left-2 hidden w-[190px] md:block"
@@ -153,6 +166,23 @@ export const HomePage = () => {
             </Reveal>
           ))}
         </div>
+        {guides.length > 0 && (
+          <nav
+            aria-label="Planning guides"
+            className="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-[14px] font-light text-muted"
+          >
+            <span>Planning guides:</span>
+            {guides.map(([slug, label]) => (
+              <Link
+                key={slug}
+                to={`/blog/${slug}`}
+                className="py-1.5 text-brass2 underline decoration-line underline-offset-4 transition-colors duration-300 hover:text-brass"
+              >
+                {label}
+              </Link>
+            ))}
+          </nav>
+        )}
       </div>
     </section>
 

@@ -72,22 +72,22 @@ export const sitePhoto = (name: string) => `/assets/site/${name}`
  * url → a photo the owner uploaded to the CMS `gallery` bucket.
  */
 const gallerySource = [
-  { l: 'Grand Reception', c: 'reception', site: 'DSC3669-2.jpg' },
-  { l: 'Ceremony Lawn', c: 'ceremony', site: 'wed.jpg' },
+  { l: 'Indoor Reception Hall', c: 'reception', site: 'DSC3669-2.jpg' },
+  { l: 'Oak-Shaded Lawn', c: 'ceremony', site: 'wed.jpg' },
   { l: 'String-Lit Terrace', c: 'outdoor', n: 5 },
-  { l: 'Golden Hour Portraits', c: 'details', site: 'f11.jpg' },
-  { l: 'The Sweetheart Table', c: 'reception', site: 'DSC3705.jpg' },
+  { l: 'Pavilion Under the Oaks', c: 'details', site: 'f11.jpg' },
+  { l: 'Timber Pavilion', c: 'reception', site: 'DSC3705.jpg' },
   { l: 'Open-Air Pavilion', c: 'outdoor', n: 8 },
-  { l: 'Evening Dancefloor', c: 'reception', site: 'DSC3707.jpg' },
-  { l: 'The Bridal Suite', c: 'details', site: 'DSC3712.jpg' },
-  { l: 'Sunset Vows', c: 'ceremony', site: 'DSC3699-2.jpg' },
+  { l: 'Path to the Hall', c: 'reception', site: 'DSC3707.jpg' },
+  { l: 'Sunlight Through the Oaks', c: 'details', site: 'DSC3712.jpg' },
+  { l: 'Arbor Walkway', c: 'ceremony', site: 'DSC3699-2.jpg' },
   { l: 'Cocktail Garden', c: 'outdoor', n: 11 },
-  { l: 'The Family Feast', c: 'reception', site: 'DSC3692.jpg' },
-  { l: 'The Grand Entrance', c: 'details', site: 'DSC3674.jpg' },
-  { l: 'Under the Arch', c: 'ceremony', site: 'arch.png' },
-  { l: 'Candlelit Tables', c: 'reception', site: 'DSC3699-Edit-2.jpg' },
-  { l: 'Garden Ceremony', c: 'ceremony', site: 'DSC3678.jpg' },
-  { l: 'First Dance', c: 'reception', site: 'DSC3699.jpg' },
+  { l: 'Lawn and Pavilion', c: 'reception', site: 'DSC3692.jpg' },
+  { l: 'Indoor Hall', c: 'details', site: 'DSC3674.jpg' },
+  { l: 'Arbor at the Entrance', c: 'ceremony', site: 'arch.png' },
+  { l: 'Entrance Walkway', c: 'reception', site: 'DSC3699-Edit-2.jpg' },
+  { l: 'Crystal Chandelier', c: 'ceremony', site: 'DSC3678.jpg' },
+  { l: 'Walkway to the Hall', c: 'reception', site: 'DSC3699.jpg' },
   // Was site/DSC3699-Edit-3.jpg, whose bottom half is flat grey in the
   // original and every derivative. Replaced with the owner's own upload of a
   // floral reception setup until a clean copy of that photo turns up.
@@ -185,6 +185,6 @@ export const faqs: Faq[] = [
   },
   {
     q: 'How do we reserve a date?',
-    a: 'Send an inquiry with your preferred date and we’ll be in touch within one business day to confirm availability, arrange a tour, and hold your date.',
+    a: 'Send an inquiry with your preferred date and we’ll be in touch within one business day to confirm availability and arrange a tour. Your date is held once the rental agreement is signed and the deposit is received.',
   },
 ]

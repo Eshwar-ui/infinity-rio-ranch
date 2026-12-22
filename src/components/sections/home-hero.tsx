@@ -41,21 +41,24 @@ export const HomeHero = () => {
       <div className="relative z-[5] mx-auto w-full max-w-[1260px] px-[clamp(20px,6vw,64px)] pb-[104px] pt-[132px]">
         <div className="grid grid-cols-1 items-center gap-[clamp(30px,5vw,72px)] md:grid-cols-[1.12fr_0.88fr]">
           <div className="text-left">
-            <div className="mb-[26px] inline-flex items-center gap-3.5 opacity-0" style={rise(0.1)}>
+            {/* The eyebrow is inside the h1: the slogan alone never says what or
+                where this place is. The block spans keep the original layout. */}
+            <h1 className="m-0 font-normal">
+            <span className="mb-[26px] inline-flex items-center gap-3.5 opacity-0" style={rise(0.1)}>
               <span className="h-px w-[42px] bg-[rgba(230,207,160,0.75)]" />
               <span className="text-[11px] font-medium uppercase tracking-[0.4em] text-[#e6cfa0]">
                 {t('home.hero.eyebrow')}
               </span>
-            </div>
-
-            <h1
-              className="m-0 font-serif text-[clamp(2.9rem,6.6vw,6rem)] font-normal leading-[0.97] tracking-[0.005em] text-[#f6efe4] opacity-0 [text-shadow:0_4px_44px_rgba(0,0,0,0.5)]"
+            </span>{' '}
+            <span
+              className="block font-serif text-[clamp(2.9rem,6.6vw,6rem)] font-normal leading-[0.97] tracking-[0.005em] text-[#f6efe4] opacity-0 [text-shadow:0_4px_44px_rgba(0,0,0,0.5)]"
               style={rise(0.3)}
             >
               {t('home.hero.title_lead')}
               <br />
               <span className="italic text-brass2">{t('home.hero.title_accent')}</span>{' '}
               {t('home.hero.title_trail')}
+            </span>
             </h1>
 
             <div

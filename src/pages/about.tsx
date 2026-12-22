@@ -33,13 +33,13 @@ export const AboutPage = () => {
         <Reveal className="relative pb-10 pr-10 md:pb-0">
           <Polaroid
             src={ABOUT_IMG}
-            alt="Golden-hour couple portraits on the grounds at Infinity at Rio Ranch"
+            alt="The timber pavilion under oak trees at Infinity at Rio Ranch"
             rotate={2}
             className="mx-auto w-full max-w-[400px]"
           />
           <Polaroid
-            src={venueImg(11)}
-            alt="The outdoor cocktail garden at Infinity at Rio Ranch"
+            src="/assets/site/DSC3705.jpg"
+            alt="The timber pavilion on the lawn at Infinity at Rio Ranch"
             rotate={-5}
             aspect="aspect-square"
             className="absolute -bottom-2 -right-2 hidden w-[180px] md:block"
