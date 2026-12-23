@@ -1,7 +1,7 @@
 import { contact } from '@/data/site'
 import { LegalPage, legal } from '@/components/layout/legal-page'
 
-const LAST_UPDATED = 'September 3, 2026'
+const LAST_UPDATED = 'December 22, 2026'
 
 export const PrivacyPolicyPage = () => (
   <LegalPage eyebrow="Your Privacy" title="Privacy Policy" updated={LAST_UPDATED}>
@@ -23,10 +23,10 @@ export const PrivacyPolicyPage = () => (
       </li>
       <li className={legal.li}>
         <strong className="text-cream">Information collected automatically</strong> — we
-        do not run analytics or advertising trackers on this site. We use only
-        functionally necessary browser storage to remember your theme preference (light
-        or dark); it identifies your browser only, never you personally, and nothing is
-        shared with a third party. Standard server logs kept by our hosting provider may
+        use Google Tag Manager and Google Analytics to understand how visitors find and
+        use this site. Google may set cookies and receive information such as the pages
+        you view, your device and browser type, and your approximate location. We also
+        use browser storage to remember your theme preference (light or dark). Standard server logs kept by our hosting provider may
         record IP address and browser type for security purposes.
       </li>
     </ul>
@@ -45,9 +45,9 @@ export const PrivacyPolicyPage = () => (
     <h2 className={legal.h2}>How we share your information</h2>
     <p className={legal.p}>
       We share information only with the service providers that help us run the
-      business and this website — our database and hosting providers, and the email
-      service we use to send invoices and booking confirmations. Each is bound to
-      handle your data only on our instructions. We may also disclose information if
+      business and this website — our database and hosting providers, the email
+      service we use to send invoices and booking confirmations, and Google for website
+      analytics. We may also disclose information if
       required to by law.
     </p>
 

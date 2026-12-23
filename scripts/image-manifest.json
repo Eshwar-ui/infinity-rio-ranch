@@ -990,6 +990,216 @@
         ]
       }
     },
+    "site/gallery/DSC03054.jpg": {
+      "hash": "551004cb2a8d1c7a",
+      "sources": {
+        "base": "/assets/_r/site/gallery/DSC03054",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1600,
+        "h": 1069,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1600
+        ]
+      }
+    },
+    "site/gallery/DSC03058.jpg": {
+      "hash": "d65da932f79de40f",
+      "sources": {
+        "base": "/assets/_r/site/gallery/DSC03058",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1600,
+        "h": 1069,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1600
+        ]
+      }
+    },
+    "site/gallery/DSC08436.jpg": {
+      "hash": "bf4de008479ab75d",
+      "sources": {
+        "base": "/assets/_r/site/gallery/DSC08436",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1600,
+        "h": 1067,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1600
+        ]
+      }
+    },
+    "site/gallery/DSC08442.jpg": {
+      "hash": "62695424a9956f22",
+      "sources": {
+        "base": "/assets/_r/site/gallery/DSC08442",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1600,
+        "h": 1067,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1600
+        ]
+      }
+    },
+    "site/gallery/DSC08485.jpg": {
+      "hash": "8793141f1b3e588c",
+      "sources": {
+        "base": "/assets/_r/site/gallery/DSC08485",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1600,
+        "h": 1067,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1600
+        ]
+      }
+    },
+    "site/gallery/DSC08653.jpg": {
+      "hash": "cc2447a75bd4f23e",
+      "sources": {
+        "base": "/assets/_r/site/gallery/DSC08653",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1069,
+        "h": 1600,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1069
+        ]
+      }
+    },
+    "site/gallery/DSC08886.jpg": {
+      "hash": "a87481c028974910",
+      "sources": {
+        "base": "/assets/_r/site/gallery/DSC08886",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1069,
+        "h": 1600,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1069
+        ]
+      }
+    },
+    "site/gallery/IMG_25121.jpg": {
+      "hash": "f01b45c178444d80",
+      "sources": {
+        "base": "/assets/_r/site/gallery/IMG_25121",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1200,
+        "h": 1600,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1200
+        ]
+      }
+    },
+    "site/gallery/IMG_25171.jpg": {
+      "hash": "db6a205a7d8a5e73",
+      "sources": {
+        "base": "/assets/_r/site/gallery/IMG_25171",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1600,
+        "h": 1200,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1600
+        ]
+      }
+    },
+    "site/gallery/IMG_2534.jpg": {
+      "hash": "52865670e5aadc77",
+      "sources": {
+        "base": "/assets/_r/site/gallery/IMG_2534",
+        "jpg": [
+          240,
+          480,
+          720,
+          960
+        ],
+        "w": 1600,
+        "h": 1200,
+        "avif": [
+          240,
+          480,
+          720,
+          960,
+          1600
+        ]
+      }
+    },
     "site/ss.jpg": {
       "hash": "be73ce9994eb4c6b",
       "sources": {

@@ -11,14 +11,6 @@
  * Both paths read the same builders below, so the two can never drift.
  */
 
-import {
-  amenities,
-  eventTypes,
-  events,
-  faqs,
-  gallery,
-  venueImg,
-} from '@/data/site'
 /*
  * Venue facts come from the CMS snapshot, not the hardcoded `site.ts` values.
  * The address, phones and capacity numbers appear both as visible copy and
@@ -30,6 +22,10 @@ import {
 import {
   contactSnapshot as contact,
   postBySlug,
+  seededAmenities as amenities,
+  seededEvents as events,
+  seededFaqs as faqs,
+  seededGallery as gallery,
   seededList,
   seededPosts,
   seededStats as stats,
@@ -39,6 +35,7 @@ import { articleHeadings } from '@/lib/post-format'
 import imageSources from '@/lib/image-sources.json'
 
 const included = seededList('included')
+const eventTypes = seededList('event_types')
 
 /**
  * The real pixel size of an image this repo ships, or null for anything else.
@@ -152,7 +149,7 @@ const OG_IMAGE = {
   url: '/assets/site/DSC3669-2.jpg',
   width: 1752,
   height: 1168,
-  alt: 'The reception hall at Infinity at Rio Ranch set for a wedding',
+  alt: 'The indoor reception hall at Infinity at Rio Ranch, with herringbone floor and chandelier',
 }
 
 /**
@@ -222,7 +219,7 @@ type RouteMeta = {
 
 const ROUTE_META: Record<string, RouteMeta> = {
   '/': {
-    title: 'Wedding & Event Venue near Austin | Infinity at Rio Ranch',
+    title: 'Wedding & Event Venue in Liberty Hill, near Austin, TX',
     description:
       'Infinity at Rio Ranch is a two-acre wedding and event venue in Liberty Hill, TX, near Austin — 2,600 sq ft indoors, 12,400 sq ft outdoors. Book a tour today.',
   },
@@ -230,24 +227,24 @@ const ROUTE_META: Record<string, RouteMeta> = {
     title: 'About Our Two-Acre Venue | Infinity at Rio Ranch',
     crumb: 'About',
     description:
-      'Two acres of rustic elegance in Liberty Hill, TX: a 2,600 sq ft indoor hall, 12,400 sq ft of grounds, a bridal suite, string-lit terrace and everything included.',
+      'A family-owned, two-acre venue in Liberty Hill, TX: 2,600 sq ft indoor hall, 12,400 sq ft of outdoor space, private bridal suite and on-site parking.',
     image: {
       url: '/assets/site/f11.jpg',
       width: 1200,
       height: 1358,
-      alt: 'Golden-hour portraits on the grounds at Infinity at Rio Ranch',
+      alt: 'The timber pavilion under oak trees at Infinity at Rio Ranch',
     },
   },
   '/gallery': {
     title: 'Venue Photo Gallery | Infinity at Rio Ranch',
     crumb: 'Gallery',
     description:
-      'Browse real weddings and events at Infinity at Rio Ranch in Liberty Hill, TX — ceremony lawn, reception hall, string-lit terrace, bridal suite and outdoor grounds.',
+      'See the indoor hall, oak-shaded lawn, timber pavilion and real event setups at Infinity at Rio Ranch, a wedding and event venue in Liberty Hill, TX.',
     image: {
       url: '/assets/site/wed.jpg',
       width: 1200,
       height: 1800,
-      alt: 'A wedding ceremony on the lawn at Infinity at Rio Ranch',
+      alt: 'Sunlight through the oak trees on the lawn at Infinity at Rio Ranch',
     },
   },
   '/contact': {
@@ -260,7 +257,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
     title: 'Wedding & Event Venue Guides | Infinity at Rio Ranch',
     crumb: 'Blog',
     description:
-      'Planning guides for weddings and events in the Texas Hill Country — choosing a venue, indoor and outdoor options, capacity, budgets and what to ask before you book.',
+      'Wedding and event planning guides for Liberty Hill and Austin, TX: choosing a venue, indoor and outdoor options, budgets and what to ask before you book.',
   },
   '/privacy-policy': {
     title: 'Privacy Policy | Infinity at Rio Ranch',
@@ -345,7 +342,9 @@ const venueNode = () => ({
     postalCode: ADDRESS.postalCode,
     addressCountry: ADDRESS.country,
   },
-  hasMap: contact.mapUrl,
+  // The venue's own Google listing (same place ID api/google-reviews.ts checks),
+  // not an address search, so the entity and the listing resolve to one place.
+  hasMap: 'https://www.google.com/maps/place/?q=place_id:ChIJpyGeLm3VWoYRSg2J_y46wmk',
   // Emitted only once a human has verified the pin — see venueGeo().
   ...(() => {
     const geo = venueGeo()
@@ -354,8 +353,6 @@ const venueNode = () => ({
   areaServed: AREA_SERVED.map((name) => ({ '@type': 'Place', name })),
   sameAs: [contact.instagram],
   currenciesAccepted: 'USD',
-  /* Indoor hall — the only floor area with a verified square footage. */
-  floorSize: { '@type': 'QuantitativeValue', value: 2600, unitCode: 'FTK' },
   additionalProperty: [
     { '@type': 'PropertyValue', name: 'Indoor space', value: '2,600 sq ft' },
     { '@type': 'PropertyValue', name: 'Outdoor space', value: '12,400 sq ft' },
@@ -554,7 +551,8 @@ const blogPostingNode = (post: Post, url: string) => {
   }
 }
 
-const blogNode = () => ({
+/** The Blog entity on its own, so a post's `isPartOf` resolves on the post's own page. */
+const blogRefNode = () => ({
   '@type': 'Blog',
   '@id': `${abs(BLOG_ROUTE)}#blog`,
   url: abs(BLOG_ROUTE),
@@ -562,6 +560,10 @@ const blogNode = () => ({
   description: ROUTE_META[BLOG_ROUTE].description,
   inLanguage: 'en-US',
   publisher: { '@id': VENUE_ID },
+})
+
+const blogNode = () => ({
+  ...blogRefNode(),
   blogPost: seededPosts.map((post) => ({
     '@type': 'BlogPosting',
     '@id': `${abs(postRoute(post.slug))}#article`,
@@ -637,7 +639,7 @@ const jsonLdFor = (pathname: string, meta: RouteMeta) => {
 
   const post = isPostRoute(pathname) ? postBySlug(postSlug(pathname)) : undefined
   if (post) {
-    graph.push(blogPostingNode(post, url), ...articleSections(post, url))
+    graph.push(blogRefNode(), blogPostingNode(post, url), ...articleSections(post, url))
     const toc = articleTocNode(post, url)
     if (toc) graph.push(toc)
   }
@@ -882,19 +884,19 @@ const routeImages = (route: string): { src: string; title: string }[] => {
   switch (route) {
     case '/':
       return [
-        { src: '/assets/site/wed.jpg', title: tag('Wedding ceremony on the lawn') },
-        { src: '/assets/site/DSC3669-2.jpg', title: tag('The grand reception hall') },
+        { src: '/assets/site/wed.jpg', title: tag('Oak-shaded lawn') },
+        { src: '/assets/site/DSC3669-2.jpg', title: tag('The indoor reception hall') },
         ...events.map((e) => ({ src: e.image, title: tag(e.title) })),
       ]
     case '/about':
       return [
-        { src: '/assets/site/f11.jpg', title: tag('Golden-hour portraits on the grounds') },
-        { src: venueImg(11), title: tag('The outdoor cocktail garden') },
+        { src: '/assets/site/f11.jpg', title: tag('Timber pavilion under the oaks') },
+        { src: '/assets/site/DSC3705.jpg', title: tag('Timber pavilion on the lawn') },
       ]
     case '/gallery':
       return gallery.map((g) => ({ src: g.src, title: tag(g.label) }))
     case '/contact':
-      return [{ src: '/assets/site/DSC3699-Edit-2.jpg', title: tag('Candlelit reception tables') }]
+      return [{ src: '/assets/site/DSC3699-Edit-2.jpg', title: tag('Tree-lined entrance walkway') }]
     default:
       return []
   }

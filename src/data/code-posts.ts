@@ -467,7 +467,7 @@ When you are ready, [contact the team](/contact) with your date, guest count, th
     faqs: [
       {
         q: "How much does a wedding venue cost in Austin, TX?",
-        a: "Wedding venue costs vary depending on the property, date, guest count and services included. Published 2026 market research shows that Austin venue starting prices differ significantly, so request a customised quotation rather than relying on a single average.",
+        a: "Wedding venue costs vary depending on the property, date, guest count and services included. Starting prices differ significantly between Austin-area venues, so request a customized quotation rather than relying on a single average.",
       },
       {
         q: "What is included in a wedding venue rental fee?",
@@ -495,13 +495,13 @@ When you are ready, [contact the team](/contact) with your date, guest count, th
       },
       {
         q: "Can I schedule a wedding venue tour at Infinity at Rio Ranch?",
-        a: "Yes. You can contact Infinity at Rio Ranch to discuss availability and arrange a venue tour. Enquiries are generally answered within one business day.",
+        a: "Yes. You can contact Infinity at Rio Ranch to discuss availability and arrange a venue tour. Inquiries are generally answered within one business day.",
       },
     ],
     ctaHeading: "Plan Your Wedding at Infinity at Rio Ranch",
-    ctaBody: "Infinity at Rio Ranch offers indoor and outdoor event spaces in Liberty Hill, TX, with a climate-controlled indoor hall, outdoor grounds, a private bridal suite, a string-lit terrace and on-site parking. If you are exploring wedding venues near Austin, Georgetown, Leander or Cedar Park, share your preferred wedding date, estimated guest count and event requirements to check availability, request a customised quotation and schedule a tour.",
+    ctaBody: "Infinity at Rio Ranch offers indoor and outdoor event spaces in Liberty Hill, TX, with a climate-controlled indoor hall, outdoor grounds, a private bridal suite, a string-lit terrace and on-site parking. If you are exploring wedding venues near Austin, Georgetown, Leander or Cedar Park, share your preferred wedding date, estimated guest count and event requirements to check availability, request a customized quotation and schedule a tour.",
     publishedAt: '2026-12-02T13:00:00.000Z',
-    updatedAt: '2026-12-02T13:00:00.000Z',
+    updatedAt: '2026-12-22T12:00:00.000Z',
     body: `Planning a wedding in Austin is exciting, but choosing the right venue can be one of the biggest decisions in your wedding budget. From elegant indoor reception halls to outdoor wedding settings and countryside venues, the Austin area offers several options for couples with different budgets and celebration styles.
 
 But how much should you actually budget for a wedding venue in Austin, TX?
@@ -514,9 +514,7 @@ Understanding these differences before requesting quotations can help you avoid 
 
 Wedding venue costs in Austin vary considerably depending on the type of property, date, guest count and services included.
 
-Published market research gives a useful starting point, but the figures should be interpreted carefully. A 2026 review of 59 Austin-area wedding venues found that only 14 published a price, with a median published starting price of $5,000 among the venues in its pricing sample. Another marketplace reported a median starting price of approximately $4,800 for Austin wedding venue listings.
-
-These are different datasets and pricing methodologies, not a guaranteed price for every venue or a complete measure of what couples eventually spend. For couples, the most useful approach is to request an itemised quotation based on their actual wedding date, guest count and requirements.
+Many venues do not publish a price, and those that do often show only a starting price for an off-peak date. A starting price is not a complete measure of what couples eventually spend. For couples, the most useful approach is to request an itemized quotation based on their actual wedding date, guest count and requirements.
 
 ### What Determines Your Wedding Venue Budget?
 
@@ -583,7 +581,7 @@ All-inclusive packages combine several wedding services into one quotation. Depe
 
 ### Custom Quotations
 
-Some venues prepare quotations according to the wedding date, guest count, event duration and requested facilities. A customised quote can be useful when your celebration does not fit a standard package.
+Some venues prepare quotations according to the wedding date, guest count, event duration and requested facilities. A customized quote can be useful when your celebration does not fit a standard package.
 
 ## Hidden Wedding Venue Costs to Consider
 
@@ -638,11 +636,11 @@ Georgetown is an option for couples looking at venues north of Austin. Consider 
 
 ### Liberty Hill, TX
 
-Liberty Hill offers another location to explore for couples who want to consider venues outside the centre of Austin.
+Liberty Hill offers another location to explore for couples who want to consider venues outside the center of Austin.
 
 ### Leander and Cedar Park
 
-These communities may be convenient for guests travelling from the north and northwest Austin area.
+These communities may be convenient for guests traveling from the north and northwest Austin area.
 
 ### Greater Austin and the Hill Country
 
@@ -682,7 +680,7 @@ Do not assume a particular guest capacity or package price without confirming it
 
 ## Questions to Ask Before Booking a Wedding Venue
 
-Before finalising your venue, ask these important questions:
+Before finalizing your venue, ask these important questions:
 
 1. Is my preferred wedding date available?
 2. What is the complete venue rental fee?
@@ -701,7 +699,7 @@ Before finalising your venue, ask these important questions:
 
 Getting answers in writing can prevent misunderstandings later.
 
-Ready to explore the venue? [Contact Infinity at Rio Ranch](/contact) to check availability, request a customised quotation and schedule a tour.`,
+Ready to explore the venue? [Contact Infinity at Rio Ranch](/contact) to check availability, request a customized quotation and schedule a tour.`,
   },
   {
     // Linear VEL-282. Edits from the source Google Doc: section numbering
@@ -722,7 +720,7 @@ Ready to explore the venue? [Contact Infinity at Rio Ranch](/contact) to check a
     coverImage: "/assets/site/DSC3692.jpg",
     coverAlt: "Oak-shaded lawn with string lights and a cedar pergola at Infinity at Rio Ranch, a family reunion venue in Liberty Hill near Austin, TX",
     seoTitle: "Family Reunion Venue Near Austin, TX | Infinity at Rio Ranch",
-    seoDescription: "Looking for a family reunion venue near Austin, TX? Explore spacious indoor and outdoor event spaces at Infinity at Rio Ranch in Liberty Hill for memorable family gatherings.",
+    seoDescription: "Plan a family reunion near Austin at a two-acre Liberty Hill venue: 2,600 sq ft indoor hall, outdoor grounds, on-site parking and outside caterers welcome.",
     category: "Event planning",
     tags: ["Family reunions","Private events","Liberty Hill","Austin events"],
     primaryQuery: "Family reunion venue near Austin",
@@ -762,7 +760,7 @@ Ready to explore the venue? [Contact Infinity at Rio Ranch](/contact) to check a
       },
     ],
     ctaHeading: "Book Your Family Reunion Venue Near Austin, TX",
-    ctaBody: "A family reunion brings generations together, and the right venue makes organizing it easier when relatives are travelling from different places. Share your preferred reunion date, estimated guest count, indoor or outdoor requirements, catering preferences, planned activities and any accessibility needs to check family event availability and current pricing, or schedule a venue tour of Infinity at Rio Ranch in Liberty Hill.",
+    ctaBody: "A family reunion brings generations together, and the right venue makes organizing it easier when relatives are traveling from different places. Share your preferred reunion date, estimated guest count, indoor or outdoor requirements, catering preferences, planned activities and any accessibility needs to check family event availability and current pricing, or schedule a venue tour of Infinity at Rio Ranch in Liberty Hill.",
     publishedAt: '2026-11-25T09:00:00.000Z',
     updatedAt: '2026-11-25T09:00:00.000Z',
     body: `Getting the entire family together is becoming increasingly special. Relatives may live in different cities, children have busy schedules, and coordinating a date that works for everyone can take time.
@@ -781,7 +779,7 @@ Hosting a reunion at home may work for a small group, but larger family gatherin
 
 ### Space for Extended Family
 
-Family reunions often involve multiple generations and relatives travelling from different places. A dedicated event space can provide room for dining, conversations, group photographs, and activities. Before booking, confirm the suitable guest capacity for your expected attendance and preferred layout.
+Family reunions often involve multiple generations and relatives traveling from different places. A dedicated event space can provide room for dining, conversations, group photographs, and activities. Before booking, confirm the suitable guest capacity for your expected attendance and preferred layout.
 
 ### A Comfortable Setting for All Generations
 
@@ -893,7 +891,7 @@ Depending on the venue's policies and available space, consider simple activitie
 
 ### Shared Family Meal
 
-A shared meal is often the centrepiece of a reunion. Discuss catering arrangements, seating, food preferences, and service timing before the event. If your family has specific food traditions, coordinate them with the caterer and venue.
+A shared meal is often the centerpiece of a reunion. Discuss catering arrangements, seating, food preferences, and service timing before the event. If your family has specific food traditions, coordinate them with the caterer and venue.
 
 ### Celebrating Family Milestones
 
@@ -935,7 +933,7 @@ The spaces are catering-friendly, and outside caterers and vendors are welcome. 
 
 ### On-Site Parking
 
-Ample on-site parking can help make arrival more convenient for family members travelling from different locations. If you expect a larger gathering, confirm that the parking arrangements are suitable for your attendance.
+Ample on-site parking can help make arrival more convenient for family members traveling from different locations. If you expect a larger gathering, confirm that the parking arrangements are suitable for your attendance.
 
 ### Dedicated Day-of Venue Contact
 
@@ -1047,7 +1045,7 @@ When you're ready, [contact the team](/contact) with your preferred reunion date
     coverImage: "/assets/site/DSC3699.jpg",
     coverAlt: "Pergola-covered walkway through live oak trees leading to the indoor event hall at Infinity at Rio Ranch, a birthday party venue in Liberty Hill near Austin, TX",
     seoTitle: "Birthday Party Venue Near Austin, TX | Infinity at Rio Ranch",
-    seoDescription: "Looking for a birthday party venue near Austin, TX? Explore indoor and outdoor celebration spaces at Infinity at Rio Ranch in Liberty Hill for memorable birthday events.",
+    seoDescription: "Host a birthday near Austin at a two-acre Liberty Hill venue: 2,600 sq ft climate-controlled hall, outdoor grounds, parking and outside caterers welcome.",
     category: "Event planning",
     tags: ["Birthday parties","Private events","Liberty Hill","Austin events"],
     primaryQuery: "Birthday party venue near Austin",
@@ -1435,7 +1433,7 @@ When comparing venues near Georgetown, look for a location that supports your pr
 
 Your venue should be convenient for the people attending your wedding. Before selecting a location, consider:
 
-- Where most guests will be travelling from
+- Where most guests will be traveling from
 - Driving time from Georgetown
 - Directions and road access
 - Parking availability
@@ -1458,7 +1456,7 @@ Start with your expected guest count. Ask each venue to confirm the appropriate 
 
 ### Location and Accessibility
 
-Check the distance from Georgetown and other areas where your guests may be travelling from. Review directions, parking, road access, and accessibility arrangements before finalizing your decision.
+Check the distance from Georgetown and other areas where your guests may be traveling from. Review directions, parking, road access, and accessibility arrangements before finalizing your decision.
 
 ### Indoor Facilities
 
@@ -1682,8 +1680,8 @@ Getting clear answers will help you make an informed decision and avoid unexpect
     // the indoor hall's chandelier and the alt text says so.
     coverImage: "/assets/site/DSC3678.jpg",
     coverAlt: "Gold and crystal chandelier lit inside the climate-controlled indoor hall at Infinity at Rio Ranch wedding venue in Liberty Hill, TX",
-    seoTitle: "Wedding Venue With Bridal Suite Near Austin | Infinity at Rio Ranch",
-    seoDescription: "Looking for a wedding venue with a bridal suite near Austin? Discover what to look for in a private preparation space and explore Infinity at Rio Ranch in Liberty Hill, TX.",
+    seoTitle: "Wedding Venue With a Bridal Suite Near Austin, TX",
+    seoDescription: "What to check in a wedding venue's bridal suite near Austin: space, mirrors, light, privacy and access times, plus questions to ask before you book.",
     category: "Venue planning",
     tags: ["Wedding venues","Bridal suite","Liberty Hill","Austin weddings"],
     primaryQuery: "Wedding venue with bridal suite near Austin",
@@ -1936,7 +1934,7 @@ This may be helpful if you want to coordinate your own wedding professionals. Co
 
 Before making your decision, review the actual venue photographs and arrange a site visit.
 
-Visit the [Infinity at Rio Ranch gallery](/gallery) to explore the bridal suite, reception hall, ceremony areas, terrace, and other venue details.
+Visit the [Infinity at Rio Ranch gallery](/gallery) to see the reception hall, ceremony areas, terrace, and other venue details.
 
 You can also learn more [about the venue](/about) and its property.
 

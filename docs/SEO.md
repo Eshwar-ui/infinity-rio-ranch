@@ -77,7 +77,7 @@ Per-route titles and descriptions:
 
 | Route | Title | Length |
 |---|---|---|
-| `/` | Wedding & Event Venue near Austin \| Infinity at Rio Ranch | 56 |
+| `/` | Wedding & Event Venue in Liberty Hill, near Austin, TX | 54 |
 | `/about` | About Our Two-Acre Venue \| Infinity at Rio Ranch | 47 |
 | `/gallery` | Venue Photo Gallery \| Infinity at Rio Ranch | 43 |
 | `/contact` | Contact & Venue Tours \| Infinity at Rio Ranch | 45 |
@@ -673,3 +673,24 @@ curl -sI https://www.infinityrioranch.com/llms.txt | grep -i content-type
 # must still be 200 (the SPA rewrites)
 curl -o /dev/null -s -w '%{http_code}\n' https://www.infinityrioranch.com/admin/login
 ```
+
+---
+
+## Dec 2026 pass (VEL-407)
+
+- `seo.ts` reads amenities, events, FAQs, gallery and event types from the CMS
+  snapshot, like the pages do. It used to read `site.ts`, so the JSON-LD and
+  sitemap listed photos the gallery no longer shows.
+- The homepage eyebrow is inside the `<h1>`: the slogan alone never named the
+  venue type or place.
+- Captions and alt text describe what each photo shows. There is no photo of the
+  bridal suite or terrace in the repo; don't label another one as if it were.
+- `vercel.json` redirects `/about-us` and `/contact-us`, URLs from the old site.
+- CMS-owned text is corrected by `supabase/seeds/2026-12-seo-corrections.sql`,
+  run by hand once, followed by a deploy.
+- Still needs the owner: real testimonials, capacity, prices, opening hours, map
+  pin (`venueGeo()`), and bridal suite and terrace photos.
+- Admin photo uploads are resized to 1600px in the browser (`lib/shrink-image.ts`).
+  Ten camera originals already in Storage (~25 MB on `/gallery`) have optimised
+  copies in `public/assets/site/gallery`; the SQL file above points the rows at them.
+- The `/contact` map mounts through `useNearViewport`.

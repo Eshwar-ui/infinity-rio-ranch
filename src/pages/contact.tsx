@@ -7,6 +7,7 @@ import { cn } from '@/lib/utils'
 import { venueImg } from '@/data/site'
 import { useContact, useCopy, useFaqs, useList } from '@/hooks/use-site-content'
 import { useJsonLd } from '@/hooks/use-document-head'
+import { useNearViewport } from '@/hooks/use-near-viewport'
 import { FAQ_JSONLD_ID, faqPageNode } from '@/lib/seo'
 import { inquirySchema, type InquiryValues } from '@/lib/inquiry-schema'
 import { Reveal } from '@/components/effects/reveal'
@@ -34,6 +35,8 @@ export const ContactPage = () => {
   const contact = useContact()
   const eventTypes = useList('event_types')
   const faqs = useFaqs()
+  // `loading="lazy"` alone fetches the map (~440 kB of JS) long before it is near view.
+  const { ref: mapRef, near: showMap } = useNearViewport()
 
   // FAQ schema is rebuilt from whatever the CMS is actually serving, so the
   // markup can never claim answers that differ from the ones on the page.
@@ -227,7 +230,11 @@ export const ContactPage = () => {
                   {contact.address}
                 </a>
               </div>
-              <div className="overflow-hidden rounded-[2px] border border-line shadow-[0_20px_45px_rgba(0,0,0,0.25)]">
+              <div
+                ref={mapRef}
+                className="min-h-[282px] overflow-hidden rounded-[2px] border border-line shadow-[0_20px_45px_rgba(0,0,0,0.25)]"
+              >
+                {showMap && (
                 <iframe
                   title="Infinity at Rio Ranch location"
                   src={contact.mapEmbedUrl}
@@ -235,6 +242,7 @@ export const ContactPage = () => {
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
+                )}
               </div>
             </div>
           </Reveal>
