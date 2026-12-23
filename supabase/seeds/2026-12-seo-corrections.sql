@@ -45,18 +45,4 @@ update public.site_copy set value = 'A look around Infinity at Rio Ranch' where 
 update public.site_copy set value = 'A look around our two acres in Liberty Hill, Texas: the oak-shaded lawn, the timber pavilion, the 2,600 sq ft indoor reception hall and real event setups. Filter by ceremony, reception, outdoor spaces or details, and tap any photo to enlarge.' where key = 'gallery.intro.body';
 update public.site_copy set value = 'Book a Tour or Check Your Date' where key = 'contact.hero.title';
 
--- Post descriptions over 160 characters, and cover alt text that described people or tables not in the photo.
-update public.posts set seo_description = 'Luxury wedding venue in Liberty Hill, near Austin: a 2,600 sq ft climate-controlled hall, oak-shaded lawn and private bridal suite. Book a tour.' where slug = 'luxury-wedding-venue-near-austin';
-update public.posts set seo_description = 'How to choose an outdoor wedding venue near Austin: lawns, shade, rain plans and indoor backup, with a look at a two-acre venue in Liberty Hill, TX.' where slug = 'outdoor-wedding-venue-near-austin';
-update public.posts set seo_description = 'How to choose an event venue near Austin: space, layout, parking, catering and the questions to ask, with a look at a two-acre Liberty Hill venue.' where slug = 'event-venue-near-austin';
-update public.posts set cover_alt = 'Arbor walkway leading to the event hall between oak trees at Infinity at Rio Ranch, Liberty Hill, Texas' where slug = 'luxury-wedding-venue-near-austin';
-update public.posts set cover_alt = 'Indoor reception hall with herringbone floor and chandelier at Infinity at Rio Ranch, Liberty Hill, Texas' where slug = 'wedding-reception-venue-near-austin';
-update public.posts set cover_alt = 'Indoor reception hall with herringbone floor and chandelier at Infinity at Rio Ranch, Liberty Hill, Texas' where slug = 'best-wedding-event-center-in-texas';
-
--- Claims the site cannot support, and one contradiction (9-12 vs 9-14 months in the same post).
-update public.posts set body = replace(body, 'mature trees, and panoramic Hill Country views gives', 'and mature oak trees gives') where slug = 'luxury-wedding-venue-near-austin';
-update public.posts set body = replace(body, '9–12 months in advance', '9–14 months in advance') where slug = 'luxury-wedding-venue-near-austin';
-update public.posts set body = replace(body, 'The ones that consistently earn five-star reviews and repeat referrals tend to share', 'Good venues tend to share') where slug = 'best-wedding-event-center-in-texas';
-update public.posts set body = replace(body, 'Why Liberty Hill, TX Is Becoming Austin''s Favorite Wedding Destination', 'Why Consider Liberty Hill, TX for a Wedding Near Austin') where slug = 'best-wedding-event-center-in-texas';
-
 commit;
