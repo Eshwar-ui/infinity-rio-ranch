@@ -112,6 +112,7 @@ const STATIC_ROUTES = [
   '/',
   '/about',
   '/gallery',
+  '/whats-included',
   '/contact',
   BLOG_ROUTE,
   '/privacy-policy',
@@ -246,6 +247,12 @@ const ROUTE_META: Record<string, RouteMeta> = {
       height: 1800,
       alt: 'Sunlight through the oak trees on the lawn at Infinity at Rio Ranch',
     },
+  },
+  '/whats-included': {
+    title: 'What’s Included & Request a Quote | Infinity at Rio Ranch',
+    crumb: 'What’s Included',
+    description:
+      'Tables, chairs, bridal suite and cleaning come with your rental in Liberty Hill, TX. Compare the 8-hour and 12-hour packages and request a quote.',
   },
   '/contact': {
     title: 'Contact & Venue Tours | Infinity at Rio Ranch',

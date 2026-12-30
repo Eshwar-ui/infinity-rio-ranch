@@ -103,6 +103,10 @@ export const Footer = () => {
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-muted">
           <span>&copy; 2025 Infinity Rio Ranch. All Rights Reserved.</span>
           <Dot />
+          <Link to="/whats-included" className="inline-flex min-h-6 items-center transition-colors duration-300 hover:text-brass2">
+            What&rsquo;s Included
+          </Link>
+          <Dot />
           <Link to="/privacy-policy" className="inline-flex min-h-6 items-center transition-colors duration-300 hover:text-brass2">
             Privacy Policy
           </Link>

@@ -167,6 +167,14 @@ export const AboutPage = () => {
           <Button asChild variant="brass">
             <Link to="/contact">{t('about.included.cta')}</Link>
           </Button>
+          <p className="mt-6 text-[14px] font-light text-muted">
+            <Link
+              to="/whats-included"
+              className="text-brass2 underline decoration-line underline-offset-4 hover:text-brass"
+            >
+              See rental hours and what’s included
+            </Link>
+          </p>
         </Reveal>
       </div>
     </section>

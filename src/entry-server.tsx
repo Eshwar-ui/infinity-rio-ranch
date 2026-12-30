@@ -17,6 +17,7 @@ import { HomePage } from '@/pages/home'
 import { AboutPage } from '@/pages/about'
 import { GalleryPage } from '@/pages/gallery'
 import { ContactPage } from '@/pages/contact'
+import { WhatsIncludedPage } from '@/pages/whats-included'
 import { PrivacyPolicyPage } from '@/pages/privacy-policy'
 import { TermsConditionsPage } from '@/pages/terms-conditions'
 import { BlogPage } from '@/pages/blog'
@@ -56,6 +57,7 @@ const PublicRoutes = () => (
       <Route path="/blog" element={<BlogPage />} />
       <Route path="/blog/:slug" element={<BlogPostPage />} />
       <Route path="/contact" element={<ContactPage />} />
+      <Route path="/whats-included" element={<WhatsIncludedPage />} />
       <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
       <Route path="/terms-conditions" element={<TermsConditionsPage />} />
       <Route path="*" element={<NotFoundPage />} />
